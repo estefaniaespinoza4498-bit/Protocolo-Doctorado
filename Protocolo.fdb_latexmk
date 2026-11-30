@@ -1,13 +1,13 @@
 # Fdb version 4
-["bibtex Protocolo"] 1794365699.75058 "Protocolo.aux" "Protocolo.bbl" "Protocolo" 1794365747.09364 0
+["bibtex Protocolo"] 1796005182.87875 "Protocolo.aux" "Protocolo.bbl" "Protocolo" 1796005241.11514 0
   "./ref.bib" 1794272462 72709 ba129ce79fcccc2b67cc0ec58fb30ca0 ""
   "C:/Users/Estefania/AppData/Local/Programs/MiKTeX/bibtex/bst/bibtex/ieeetr.bst" 1291864344 18361 1a00e58565e7f19bf2b3e1bfb82254ae ""
-  "Protocolo.aux" 1794365741 51505 a8f6f1fe1fc7a16bd2d3774ef817a9c5 "pdflatex"
+  "Protocolo.aux" 1796005232 50945 bdec36a25222ebebe119955ef55875ff "pdflatex"
   (generated)
   "Protocolo.bbl"
   "Protocolo.blg"
   (rewritten before read)
-["pdflatex"] 1794365701.08731 "c:/Users/Estefania/Documents/TESIS MAESTRIA/Protocolo-Doctorado/Protocolo.tex" "Protocolo.pdf" "Protocolo" 1794365747.0975 0
+["pdflatex"] 1796005185.94215 "c:/Users/Estefania/Documents/TESIS MAESTRIA/Protocolo-Doctorado/Protocolo.tex" "Protocolo.pdf" "Protocolo" 1796005241.11875 0
   "C:/Users/Estefania/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map" 1794364491 103711 627c93a69218fa23b23fe155fe32fd5a ""
   "C:/Users/Estefania/AppData/Local/MiKTeX/miktex/data/le/pdftex/pdflatex.fmt" 1793317139 13404699 98a5147a5083b144ca8b12d10977d2a3 ""
   "C:/Users/Estefania/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-ec.enc" 1256929440 2375 baa924870cfb487815765f9094cf3728 ""
@@ -292,14 +292,14 @@
   "Contenido/Plan/Plan.tex" 1793747214 1573 98e53a3a5c06d7cf35b612ac068bd4e1 ""
   "Contenido/Plan/planteamiento-1.png" 1793305783 1702963 6bef686ffa495675962f04b6b65c288b ""
   "Contenido/Res/Res.tex" 1793747214 1903 aad8d06aee17d48f2e01dbb339d5c4d7 ""
-  "Contenido/Resu/Resu.tex" 1794363913 128648 f2c2f2ca6d689842254c31d0c58b5586 ""
-  "Protocolo.aux" 1794365741 51505 a8f6f1fe1fc7a16bd2d3774ef817a9c5 "pdflatex"
-  "Protocolo.bbl" 1794365700 18238 0e3b3591f92f55370845043fe635501f "bibtex Protocolo"
-  "Protocolo.lof" 1794365741 12705 1e43d904c11be64382cf4c0d9931ec42 "pdflatex"
-  "Protocolo.lot" 1794365741 3187 06a75bd337880b01c9ea2c55a5b80132 "pdflatex"
-  "Protocolo.out" 1794365741 19245 2e8c31b2c653396acc76f0540f97f4e1 "pdflatex"
+  "Contenido/Resu/Resu.tex" 1796005119 148152 0a00c492270b12345e299840c07b4bca ""
+  "Protocolo.aux" 1796005232 50945 bdec36a25222ebebe119955ef55875ff "pdflatex"
+  "Protocolo.bbl" 1796005184 18238 0e3b3591f92f55370845043fe635501f "bibtex Protocolo"
+  "Protocolo.lof" 1796005232 12473 dd9bd6795ef83d92fab94e25b779b512 "pdflatex"
+  "Protocolo.lot" 1796005232 3187 28b79a76814bcc22ef549435b761aa07 "pdflatex"
+  "Protocolo.out" 1796005232 19068 7d6f488ff5184ab27a31cdb1f9632095 "pdflatex"
   "Protocolo.tex" 1794365643 16230 e0b70ddb5d9293b0b74b457138af98a9 ""
-  "Protocolo.toc" 1794365741 7767 56ec3a3ffc148ac5b897df3043c0867d "pdflatex"
+  "Protocolo.toc" 1796005232 7734 2500e9f86c5ad5305c7ea61624cf7dea "pdflatex"
   "c:/Users/Estefania/Documents/TESIS MAESTRIA/Protocolo-Doctorado/Protocolo.tex" 1794365643 16230 e0b70ddb5d9293b0b74b457138af98a9 ""
   "imagenes/Ant/2FOM-bucles.png" 1793305793 1093791 7fa716d180d4c1f7e92f079818512aab ""
   "imagenes/Ant/2FOM-conformaciones.png" 1793305793 1296374 1d0f86bca523a14ecd279a9fe1732e92 ""
@@ -325,8 +325,7 @@
   "imagenes/Resu/ciego.pdf" 1793305805 2080187 35ff83d6469450b2bb89431fe0ac5aad ""
   "imagenes/Resu/ciego.png" 1793305805 22166 b31881bee942bb67053c5a9fd9049af1 ""
   "imagenes/Resu/corregida-corregida.png" 1793926555 466486 f1b940ce462c7148683129380533aaee ""
-  "imagenes/Resu/dccm.pdf" 1793305805 1117970 7e4322282fa115c16edd49b967445f6a ""
-  "imagenes/Resu/fel.pdf" 1793747216 538826 268dbd9f470dc1dc67bb1a218da01a06 ""
+  "imagenes/Resu/dccm-sin_ille.pdf" 1795911086 390835 1c35006b8d1de73369c11762c9411301 ""
   "imagenes/Resu/figure_2.pdf" 1793305806 74305 f5adeb9a488603913c8b5ce3d39feaf9 ""
   "imagenes/Resu/figure_5.png" 1793305807 13172381 af2ba3913477f5117ae2c00d22ecff41 ""
   "imagenes/Resu/fukui-gly-resul-1.pdf" 1793747216 2827494 ddc986915e457246e755faa948d624b8 ""
@@ -334,8 +333,8 @@
   "imagenes/Resu/molecula.png" 1793305809 116945 5531411d71b3a3183d26a0d867e11048 ""
   "imagenes/Resu/opt-gly-4.pdf" 1793305809 3465350 6f91a660c4aae3c12fd5d9d7be3b34e0 ""
   "imagenes/Resu/orto-1.pdf" 1793305809 2129214 c264252e5040cbca47ca9d8712d842cb ""
-  "imagenes/Resu/orto-c60.png" 1793305809 20507 e428721ead43f3b33385c24339f856a7 ""
   "imagenes/Resu/pca-common.pdf" 1793305809 722716 cb7823e0386d284f164b0795697c8ed3 ""
+  "imagenes/Resu/pca_fel.pdf" 1795734331 2785522 42e8ff14a11f08e614c4b87bd73bb891 ""
   "imagenes/Resu/radio.pdf" 1793305810 146923 e8bb6bd3991f2a7f0314255b34aa4c82 ""
   "imagenes/Resu/radio_giro.pdf" 1793305810 666419 edc72919d79f361f9b1e06b121a14046 ""
   "imagenes/Resu/repor-c60.pdf" 1793305810 2080189 8bc8d953b8cc120e8ec3c09785b27f4d ""
