@@ -1,0 +1,1365 @@
+
+\section{Identificación de propuestas regioquímicas y funcionalización secuencial de C\textsubscript{60} con glicina}
+
+Para estudiar la funcionalización de la jaula de C\textsubscript{60} con glicina, se realizaron cálculos de optimización geométrica y análisis de frecuencias vibracionales mediante la teoría del funcional de la densidad (DFT), empleando el funcional híbrido B3LYP y el conjunto de bases 6-311G(d,p). La ausencia de frecuencias imaginarias permitió confirmar que las estructuras optimizadas corresponden a mínimos locales en la superficie de energía potencial, dentro del nivel de teoría utilizado. Adicionalmente, se calcularon las funciones de Fukui con el propósito de identificar regiones de la jaula susceptibles a la adición de nuevas moléculas de glicina.
+
+Debido a la simetría icosaédrica del C\textsubscript{60} prístino, sus 60 átomos de carbono son equivalentes por simetría. Por esta razón, para estudiar la primera adición se mantuvo el carbono C59 como sitio de unión del grupo derivado de la glicina y se modificó la posición del átomo de hidrógeno incorporado a la jaula. De esta manera se obtuvieron seis propuestas regioquímicas, correspondientes a diferentes posiciones de adición sobre la superficie del fullereno.
+
+En la Figura~\ref{fig:isomeros-gly1-2} se muestran las seis estructuras propuestas. Los isómeros a y b corresponden a las posiciones C59--C43 y C59--C58, respectivamente, mientras que los isómeros c y d representan adiciones sobre los pares C59--C11 y C59--C10. Estos últimos permiten comparar configuraciones vicinales asociadas con enlaces de tipo [6,6] y [5,6], respectivamente. Por su parte, los isómeros e y f corresponden a las posiciones C59--C50 y C59--C51, consideradas para ampliar la comparación a otras regiones de la jaula.
+
+\begin{figure}[H]
+      \centering
+      \includegraphics[width=1.0\textwidth]{imagenes/Resu/resu-1-opt.pdf}
+      \caption{Isómeros propuestos para la primera adición de glicina al C\textsubscript{60}. La glicina se une al carbono C59; los círculos azules señalan el segundo carbono del enlace evaluado: (a) C43, (b) C58, (c) C11, (d) C10, (e) C50 y (f) C51.}
+      \label{fig:isomeros-gly1-2}
+        \end{figure}
+        
+Las energías relativas obtenidas para estas estructuras se presentan en la Tabla~\ref{tab:isomeros-gly1}. El isómero C\textsubscript{60}(Gly)-c, correspondiente a los carbonos C59 y C11, presentó la menor energía y se estableció como estructura de referencia con un valor de 0.000 kcal mol$^{-1}$. Los demás isómeros mostraron diferencias energéticas comprendidas entre 0.010 y 0.074 kcal mol$^{-1}$, siendo C\textsubscript{60}(Gly)-e el de mayor energía relativa.
+        
+  \begin{itemize}
+    \item \textbf{Isómero C\textsubscript{60}(Gly)-a (C59, C43):} El átomo de hidrógeno se localiza en una posición frontal sobre la cara del pentágono con respecto al grupo glicina.
+    \item \textbf{Isómero C\textsubscript{60}(Gly)-b (C59, C58):} Representa una disposición de adición en posición \textit{para} en la red hexagonal contigua con respecto a la glicina.
+    \item \textbf{Isómero C\textsubscript{60}(Gly)-c (C59, C11):} Corresponde a una adición vicinal (1,2) en posición \textit{orto} a través de un enlace de tipo [6,6] (fusión hexágono-hexágono).
+    \item \textbf{Isómero C\textsubscript{60}(Gly)-d (C59, C10):} Constituye una adición vicinal (1,2) a través de un enlace de tipo [5,6] (fusión pentágono-hexágono) entre los carbonos C59 y C10.
+    \item \textbf{Isómero C\textsubscript{60}(Gly)-e (C59, C50):} Propuesta diseñada en una región opuesta (antípoda) de la jaula con el fin de evaluar y descartar si las interacciones a larga distancia o la polarización de la red generan una mayor estabilidad termodinámica.
+    \item \textbf{Isómero C\textsubscript{60}(Gly)-f (C59, C51):} Corresponde a la funcionalización en un carbono adyacente a la posición opuesta evaluada en el inciso (e).
+\end{itemize}
+
+\begin{table}[H]
+    \centering
+    \caption{Energías de formación de los isómeros del complejo C\textsubscript{60}(Gly).Energías relativas de los seis isómeros propuestos para la primera adición de glicina a C\textsubscript{60}(Gly) }
+    \label{tab:isomeros-gly1}
+    \renewcommand{\arraystretch}{1.15}
+    \begin{tabular}{lcc}
+        \toprule
+        \textbf{Isómero} & \textbf{Carbonos de enlace} & \textbf{Energía relativa (kcal mol$^{-1}$)} \\
+        \midrule
+      C\textsubscript{60}(Gly)-a & C59, C43 & 0.059 \\
+      C\textsubscript{60}(Gly)-b & C59, C58 & 0.010 \\
+       \textbf{  C\textsubscript{60}(Gly)-c} &\textbf{ C59, C11} & \textbf{0.000} \\
+         C\textsubscript{60}(Gly)-d & C59, C10 & 0.027 \\
+        C\textsubscript{60}(Gly)-e & C59, C50 & 0.074 \\
+         C\textsubscript{60}(Gly)-f & C59, C51 & 0.045 \\
+        \bottomrule
+    \end{tabular}
+\end{table}      
+        
+  Como puede observarse, las diferencias energéticas entre los seis isómeros son pequeñas, lo que indica que presentan energías muy similares al nivel de teoría empleado. Aunque el isómero C\textsubscript{60}(Gly)-c corresponde a la estructura de menor energía entre las evaluadas, no se observa una preferencia energética marcada respecto a las demás configuraciones. Asimismo, estas diferencias no permiten establecer cuál de los isómeros se formaría preferentemente durante una reacción, ya que para ello sería necesario conocer las barreras de activación de las distintas rutas de adición.
+
+Considerando los resultados obtenidos, se seleccionó el isómero C\textsubscript{60}(Gly)-c como estructura de partida para continuar con la funcionalización de la jaula. A partir de esta geometría optimizada se calcularon las funciones de Fukui para ataque nucleofílico ($f^{+}$), con el propósito de identificar regiones susceptibles a recibir densidad electrónica. La distribución espacial de estas funciones se visualizó utilizando un isovalor de 0.003 a.u., lo que permitió proponer diferentes posiciones para la incorporación de las siguientes moléculas de glicina.
+
+Para la segunda adición se consideraron cuatro sitios candidatos sobre el sistema C\textsubscript{60}(Gly)-c. Las estructuras optimizadas correspondientes se muestran en la Figura~\ref{fig:secuencia-gly}. Los pares de carbonos evaluados fueron C31--C30, C07--C19, C28--C27 y C54--C53, correspondientes a los candidatos a, b, c y d, respectivamente. Estas posiciones se seleccionaron a partir del análisis de reactividad local y posteriormente se compararon sus energías relativas.   
+
+           
+    \begin{figure}[H]
+      \centering
+      \includegraphics[width=0.7\textwidth]{imagenes/Resu/fukui-gly-resul-1.pdf}
+      \caption{Estructuras seleccionadas durante la funcionalización secuencial de la jaula de C\textsubscript{60} con glicina. Los paneles muestran los sistemas con uno, dos, tres y cuatro grupos de glicina, respectivamente.}
+      \label{fig:secuencia-gly}
+        \end{figure}    
+             
+Una vez obtenidas las estructuras correspondientes a la segunda adición, se tomó la configuración de menor energía entre las evaluadas para continuar con la incorporación de una tercera molécula de glicina. Para ello se analizaron nuevamente las funciones de Fukui del sistema C\textsubscript{60}(Gly)\textsubscript{2}, identificando cuatro posibles posiciones de adición. Las alternativas consideradas se muestran en la Figura~\ref{fig:isomeros-gly3}, donde los círculos azules indican los pares de carbonos evaluados.
+
+ \begin{figure}[H]
+      \centering
+      \includegraphics[width=1.0\textwidth]{imagenes/Resu/resu-2-fukui.pdf}
+      \caption{Alternativas estructurales consideradas para continuar la funcionalización de C\textsubscript{60} con un tercer grupo de glicina. Los círculos azules indican los pares de carbonos evaluados como sitios de adición.}
+      \label{fig:isomeros-gly3}
+        \end{figure} 
+        
+ De manera similar, para la incorporación de una cuarta molécula de glicina se analizaron nuevas posiciones sobre el sistema C\textsubscript{60}(Gly)\textsubscript{3}. Las cuatro alternativas propuestas se muestran en la Figura~\ref{fig:isomeros-gly2}. En esta etapa se consideraron los pares de carbonos C52--C23, C29--C58, C49--C36 y C14--C15, correspondientes a los candidatos a, b, c y d, respectivamente.
+\begin{figure}[H]
+      \centering
+      \includegraphics[width=1.0\textwidth]{imagenes/Resu/resu-3-fukui.pdf}
+      \caption{Alternativas estructurales consideradas para la cuarta adición de glicina al sistema C\textsubscript{60}(Gly)\textsubscript{3}. Los círculos azules señalan los pares de carbonos analizados para formar el complejo C\textsubscript{60}(Gly)\textsubscript{4}.}
+      \label{fig:isomeros-gly4}
+        \end{figure}            
+
+ Las energías relativas obtenidas para la segunda, tercera y cuarta adición se presentan en la Tabla~\ref{tab:adicion-secuencial-gly}. Para cada etapa se tomó como referencia la estructura de menor energía entre las alternativas evaluadas, lo que permitió comparar las diferentes posiciones propuestas dentro de cada sistema.
+ 
+ \begin{table}[H]
+    \centering
+    \caption{Sitios candidatos para la adición secuencial de glicina en C\textsubscript{60}, propuestos a partir de los índices de reactividad de Fukui. La selección identifica el sitio empleado para continuar la funcionalización.}
+    \label{tab:adicion-secuencial-gly}
+    \renewcommand{\arraystretch}{1.15}
+    \begin{threeparttable}
+        \begin{tabular}{clcc}
+            \toprule
+            \textbf{Sistema} & \textbf{Candidato} & \textbf{Carbonos de adición} & \textbf{Energía relativa (kcal mol$^{-1}$)} \\
+            \midrule
+            \multirow{4}{*}{C\textsubscript{60}(Gly)\textsubscript{2}}
+              & a) & C31, C30 & 0.696 \\
+              & b) & C07, C19 & 0.789 \\
+              & c) & C28, C27 & 0.850 \\
+              & \textbf{d)} & \textbf{C54, C53} & \textbf{0.000} \\
+            \addlinespace
+            \multirow{4}{*}{C\textsubscript{60}(Gly)\textsubscript{3}}
+              & \textbf{a)} & \textbf{C28, C27} & \textbf{0.000} \\
+              & b) & C35, C48 & 3.935 \\
+              & c) & C30, C31 & 1.142 \\
+              & d) & C17, C18 & 1.208 \\
+            \addlinespace
+            \multirow{4}{*}{C\textsubscript{60}(Gly)\textsubscript{4}}
+              & a) & C52, C23 & 0.676 \\
+              & \textbf{b)} & \textbf{C29, C58} & \textbf{0.000} \\
+              & c) & C49, C36 & 0.640 \\
+              & d) & C14, C15 & 2.180 \\
+            \bottomrule
+        \end{tabular}
+        \begin{tablenotes}[flushleft]
+            \footnotesize \item Los valores en negritas corresponden a las posiciones seleccionadas en los cálculos originales para la siguiente etapa de funcionalización.
+        \end{tablenotes}
+    \end{threeparttable}
+\end{table}
+       
+ Para la segunda adición, el candidato d, correspondiente a los carbonos C54 y C53, presentó la menor energía, con un valor de referencia de 0.000 kcal mol$^{-1}$. Los candidatos a, b y c mostraron energías relativas de 0.696, 0.789 y 0.850 kcal mol$^{-1}$, respectivamente. Las diferencias entre las cuatro estructuras son inferiores a 1 kcal mol$^{-1}$, lo que indica que presentan energías relativamente próximas. Estas variaciones pueden estar relacionadas con las diferencias geométricas y electrónicas que se producen al incorporar una segunda molécula de glicina en distintas posiciones de la jaula. A partir de esta comparación se seleccionó la estructura correspondiente a los carbonos C54 y C53 para continuar con la funcionalización.
+
+En la tercera adición se encontró una mayor separación energética entre las estructuras evaluadas. El candidato a, correspondiente a los carbonos C28 y C27, presentó la menor energía y se estableció como referencia con un valor de 0.000 kcal mol$^{-1}$. Los candidatos c y d mostraron diferencias energéticas de 1.142 y 1.208 kcal mol$^{-1}$, respectivamente, mientras que el candidato b, correspondiente a los carbonos C35 y C48, presentó la mayor diferencia, con 3.935 kcal mol$^{-1}$.
+
+A diferencia de la segunda adición, en esta etapa se observa una mayor variación entre las energías relativas de las estructuras propuestas. Esto indica que la posición de incorporación de la tercera molécula de glicina influye sobre la energía de las configuraciones estudiadas. Las diferencias encontradas pueden estar relacionadas con cambios en la geometría de la jaula, la distribución electrónica y las interacciones entre los grupos previamente incorporados. Sin embargo, a partir de las energías relativas no es posible determinar cuál de estos factores presenta la mayor contribución. Debido a que el candidato a mostró la menor energía entre las alternativas consideradas, se seleccionó la estructura correspondiente a los carbonos C28 y C27 para continuar con la cuarta adición.
+
+Finalmente, para la formación del sistema C\textsubscript{60}(Gly)\textsubscript{4}, el candidato b, correspondiente a los carbonos C29 y C58, presentó la menor energía, con un valor de referencia de 0.000 kcal mol$^{-1}$. Los candidatos c y a mostraron diferencias energéticas de 0.640 y 0.676 kcal mol$^{-1}$, respectivamente, mientras que el candidato d, correspondiente a los carbonos C14 y C15, presentó la mayor diferencia, con 2.180 kcal mol$^{-1}$.
+
+En esta última etapa se encontró que tres de las cuatro estructuras presentan diferencias energéticas inferiores a 0.7 kcal mol$^{-1}$, mientras que el candidato d se encuentra a una energía mayor. Esto indica que distintas posiciones de incorporación de la cuarta molécula de glicina conducen a estructuras con energías relativamente próximas. Las diferencias observadas pueden estar relacionadas con la disposición espacial de los grupos funcionales y los cambios estructurales producidos durante la adición. No obstante, sería necesario realizar un análisis adicional de las geometrías optimizadas y de las interacciones intramoleculares para determinar el origen de estas diferencias. Con base en los resultados obtenidos, se seleccionó el candidato b, correspondiente a los carbonos C29 y C58, como estructura final del sistema C\textsubscript{60}(Gly)\textsubscript{4}.
+
+En conjunto, los resultados muestran que las diferencias energéticas entre las estructuras propuestas varían conforme aumenta el número de moléculas de glicina incorporadas a la jaula de C\textsubscript{60}. Para la primera adición, las seis configuraciones presentaron diferencias inferiores a 0.1 kcal mol$^{-1}$, mientras que para la segunda adición la diferencia máxima fue de 0.850 kcal mol$^{-1}$. En la tercera y cuarta adición se encontraron separaciones energéticas mayores, de hasta 3.935 y 2.180 kcal mol$^{-1}$, respectivamente. Estos resultados muestran que la posición de incorporación de los grupos de glicina influye sobre la energía de las estructuras obtenidas, aunque no permiten establecer una relación directa entre el número de grupos incorporados y el impedimento estérico del sistema.
+
+De esta manera, el análisis de las funciones de Fukui permitió proponer posibles sitios de adición a partir de la susceptibilidad electrónica local, mientras que la comparación de energías relativas proporcionó un criterio para seleccionar las estructuras de menor energía entre las alternativas evaluadas. Con base en ambos análisis se estableció una secuencia de funcionalización que parte del isómero C\textsubscript{60}(Gly)-c y continúa con las posiciones C54--C53, C28--C27 y C29--C58 para la segunda, tercera y cuarta adición, respectivamente. Las estructuras seleccionadas durante este proceso se muestran en la Figura~\ref{fig:isomeros-gly4}.
+       
+\begin{figure}[H]
+      \centering
+      \includegraphics[width=1.0\textwidth]{imagenes/Resu/opt-gly-4.pdf}
+      \caption{Estructuras optimizadas de los isómeros evaluados para la segunda adición de glicina al sistema  C\textsubscript{60}(Gly). Los paneles (a)--(d) corresponden a las alternativas estructurales comparadas en esta etapa.}
+      \label{fig:isomeros-gly2}
+        \end{figure}
+
+        
+
+\section{Análisis de descriptores de reactividad global (PI y AE)}
+
+Con el propósito de evaluar los cambios en las propiedades electrónicas del fullereno después de su funcionalización con glicina, se analizaron el potencial de ionización (PI) y la afinidad electrónica (AE) del C\textsubscript{60} prístino y del sistema tetrafuncionalizado C\textsubscript{60}(Gly)\textsubscript{4}. Estos parámetros permiten comparar la energía necesaria para remover un electrón y la tendencia energética de cada estructura a aceptar un electrón, respectivamente. Los valores obtenidos se presentan en la Tabla~\ref{tab:energias-referencia}.
+
+\begin{table}[H]
+    \centering
+    \caption{Potencial de ionización (PI) y afinidad electrónica (AE), en eV, del fullereno C\textsubscript{60} y del aducto C\textsubscript{60}(Gly)\textsubscript{4}.}
+    \label{tab:energias-referencia}
+    \renewcommand{\arraystretch}{1.15}
+    \begin{tabular}{lcc}
+        \toprule
+        \textbf{Sistema} & \textbf{PI (eV)} & \textbf{AE (eV)} \\
+        \midrule
+        Fullereno C\textsubscript{60} & 7.608 & 2.454 \\
+        C\textsubscript{60}(Gly)\textsubscript{4} & 6.849 & 1.779 \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+Como se observa en la Tabla~\ref{tab:energias-referencia}, el potencial de ionización disminuye de 7.608 eV en el C\textsubscript{60} prístino a 6.849 eV en el sistema C\textsubscript{60}(Gly)\textsubscript{4}, lo que representa una diferencia de 0.759 eV. Esta disminución indica que la extracción de un electrón requiere menos energía en el derivado funcionalizado. Por lo tanto, la incorporación de cuatro grupos de glicina modifica las propiedades electrónicas de la jaula y favorece, desde el punto de vista energético, la pérdida de un electrón respecto al fullereno sin funcionalizar.
+
+Por su parte, la afinidad electrónica presenta una disminución de 2.454 a 1.779 eV, equivalente a 0.675 eV. Este resultado indica que el sistema tetrafuncionalizado tiene una menor tendencia energética a aceptar un electrón en comparación con el C\textsubscript{60} prístino. En conjunto, ambos parámetros muestran que la incorporación de glicina modifica la respuesta electrónica del fullereno, disminuyendo tanto la energía necesaria para su ionización como la afinidad por un electrón adicional.
+
+Estos cambios son relevantes debido a que la capacidad de donar o aceptar electrones puede intervenir en procesos de transferencia electrónica asociados con sistemas biológicos. En particular, la disminución del potencial de ionización sugiere que el derivado tetrafuncionalizado podría participar con mayor facilidad en procesos de donación electrónica. Sin embargo, esta característica no permite establecer por sí sola una actividad antioxidante, ya que dicha propiedad también depende de la naturaleza de las especies reactivas, del medio y de los mecanismos involucrados.
+
+De esta manera, los resultados indican que la funcionalización con glicina no solamente modifica la estructura del C\textsubscript{60}, sino también sus propiedades electrónicas globales. Además, la incorporación de grupos funcionales polares, como los grupos amino y carboxilo, introduce nuevos sitios de interacción que podrían influir en su comportamiento en medios acuosos y en el reconocimiento molecular. Para complementar este análisis, se evaluó la distribución del potencial electrostático de los sistemas obtenidos durante las distintas etapas de funcionalización.
+
+
+\section{Potencial electrostático superficial}
+
+Con la finalidad de analizar cómo cambia la distribución electrostática del fullereno conforme aumenta el número de grupos de glicina, se evaluaron los sistemas C\textsubscript{60}, C\textsubscript{60}(Gly), C\textsubscript{60}(Gly)\textsubscript{2}, C\textsubscript{60}(Gly)\textsubscript{3} y C\textsubscript{60}(Gly)\textsubscript{4}. El análisis se realizó mediante los valores de potencial electrostático obtenidos con el programa Multiwfn. Los resultados promedio correspondientes a cada estructura se presentan en la Tabla~\ref{tab:potencial-electrostatico}.
+
+\begin{table}[H]
+    \centering
+    \caption{Valores promedio de potencial electrostático para el fullereno C\textsubscript{60} y los sistemas funcionalizados con una a cuatro moléculas de glicina.}
+    \label{tab:potencial-electrostatico}
+    \renewcommand{\arraystretch}{1.15}
+    \begin{tabular}{lc}
+        \toprule
+        \textbf{Sistema} & \textbf{Potencial electrostático promedio} \\
+        \midrule
+        fullereno C\textsubscript{60} & 1.465 \\
+        C\textsubscript{60}(Gly) & 0.975 \\
+        C\textsubscript{60}(Gly)\textsubscript{2} & 2.289 \\
+        C\textsubscript{60}(Gly)\textsubscript{3} & 2.556 \\
+        C\textsubscript{60}(Gly)\textsubscript{4} & 6.024 \\
+        \midrule
+        \textbf{Promedio} & \textbf{2.662} \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+Los valores de la Tabla~\ref{tab:potencial-electrostatico} muestran que la incorporación de glicina modifica el potencial electrostático promedio del sistema. El fullereno prístino presenta un valor de 1.465, mientras que la primera adición de glicina produce una disminución hasta 0.975. Sin embargo, a partir de la segunda incorporación se observa un incremento progresivo, con valores de 2.289 y 2.556 para los sistemas con dos y tres grupos de glicina, respectivamente, hasta alcanzar 6.024 en el derivado tetrafuncionalizado.
+
+Este comportamiento indica que la variación del potencial electrostático no es uniforme durante todas las etapas de funcionalización. Aunque la primera adición disminuye el valor promedio, las incorporaciones posteriores producen un desplazamiento hacia valores más positivos. En particular, el sistema C\textsubscript{60}(Gly)\textsubscript{4} presenta el mayor potencial promedio entre las estructuras evaluadas, con un valor aproximadamente cuatro veces superior al del fullereno prístino. Esta diferencia sugiere que la presencia y distribución de los grupos de glicina influyen de manera importante en las características electrostáticas del sistema.
+
+Para examinar con mayor detalle este comportamiento, en la Figura~\ref{fig:esp-promedio} se presenta la distribución de los valores de potencial electrostático asociados con los sitios atómicos de cada estructura. A diferencia de los valores promedio, esta representación permite identificar las regiones que presentan contribuciones positivas y negativas, así como los cambios que ocurren durante las adiciones sucesivas de glicina.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1.0\textwidth]{imagenes/Resu/figure_2.pdf}
+    \caption{Distribución de los valores de potencial electrostático asociados con los sitios atómicos del fullereno C\textsubscript{60} y de los sistemas funcionalizados con una a cuatro moléculas de glicina. Las líneas verticales discontinuas separan los sistemas analizados.}
+    \label{fig:esp-promedio}
+\end{figure}
+
+Como se observa en la Figura~\ref{fig:esp-promedio}, los valores correspondientes a los átomos de carbono del fullereno prístino se distribuyen principalmente alrededor de cero, aunque algunos sitios presentan desviaciones positivas. Después de la incorporación de glicina, la distribución se amplía y aparecen regiones con valores positivos y negativos de mayor magnitud. Este comportamiento se relaciona con la presencia de átomos de distinta electronegatividad y con la redistribución de la densidad electrónica alrededor de los grupos funcionales incorporados.
+
+Los valores más negativos se encuentran principalmente asociados con los átomos de oxígeno y nitrógeno de los sustituyentes, con contribuciones que se aproximan a -20 kcal mol$^{-1}$. Por el contrario, algunos átomos de hidrógeno presentan valores positivos superiores a 20 kcal mol$^{-1}$. Esta diferencia permite distinguir regiones con características electrostáticas opuestas dentro de una misma estructura. Asimismo, se observa que la incorporación sucesiva de glicina aumenta el número de sitios con contribuciones electrostáticas diferenciadas, especialmente en los sistemas con tres y cuatro sustituyentes.
+
+La coexistencia de estas regiones indica que, aunque el potencial promedio aumenta durante las últimas etapas de funcionalización, la superficie molecular no adquiere un carácter uniformemente positivo. Por el contrario, conserva zonas con distinta distribución electrostática, lo que podría favorecer interacciones de diferente naturaleza con otras moléculas. Para observar espacialmente estas regiones, se analizó el mapa de potencial electrostático molecular del sistema C\textsubscript{60}(Gly)\textsubscript{4}, presentado en la Figura~\ref{fig:mep-gly4}.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1.0\textwidth]{imagenes/Resu/figure_5.png}
+    \caption{Mapa de potencial electrostático molecular del sistema C\textsubscript{60}(Gly)\textsubscript{4} observado desde dos orientaciones. Los colores representan regiones de potencial negativo (rojo), cercano a cero (verde) y positivo (azul).}
+    \label{fig:mep-gly4}
+\end{figure}
+
+En la Figura~\ref{fig:mep-gly4} se observa que las regiones de potencial electrostático negativo, representadas en rojo, se localizan principalmente alrededor de los átomos de oxígeno de los grupos carboxilo. Por su parte, las regiones positivas, identificadas en azul, se encuentran próximas a determinados átomos de hidrógeno de los sustituyentes. La superficie de la jaula de C\textsubscript{60} conserva principalmente tonalidades verdes, correspondientes a valores cercanos a cero dentro de la escala empleada. Esta distribución confirma que la incorporación de glicina genera una superficie electrostáticamente heterogénea, sin eliminar las características del núcleo carbonoso.
+
+La presencia simultánea de regiones positivas, negativas y cercanas a cero resulta de interés para el reconocimiento molecular, debido a que permite considerar diferentes posibilidades de interacción con una proteína. Las zonas de potencial negativo podrían participar en interacciones con regiones electropositivas o actuar como sitios aceptores de puentes de hidrógeno, mientras que las regiones de potencial positivo podrían favorecer interacciones con grupos electronegativos. Asimismo, la superficie carbonosa del fullereno podría contribuir a contactos de dispersión y a interacciones con regiones poco polares.
+
+En relación con la posible interacción del sistema C\textsubscript{60}(Gly)\textsubscript{4} con proteínas del virus del dengue, estos resultados proporcionan información sobre las características electrostáticas del ligando que podrían intervenir en el reconocimiento molecular. No obstante, la distribución de potencial observada no permite establecer por sí sola la afinidad, la estabilidad ni la especificidad de una interacción con la proteína NS2B-NS3. Para determinar estas características es necesario considerar también la distribución electrostática de la proteína, la geometría del sitio de unión y los resultados de los estudios de acoplamiento molecular.
+
+En conjunto, los resultados muestran que la funcionalización secuencial con glicina modifica tanto las propiedades electrónicas globales como la distribución electrostática superficial del fullereno. La disminución del potencial de ionización y de la afinidad electrónica, junto con la aparición de regiones electrostáticas diferenciadas, indica que la incorporación de los sustituyentes modifica las posibilidades de interacción del sistema. Estas características constituyen una base para analizar posteriormente su comportamiento frente a la diana biológica seleccionada.
+\section{Estructura de la proteína NS2B-NS3}
+\label{sec:estructura_ns2b_ns3}
+
+La proteasa NS2B-NS3 del virus del dengue serotipo 2 (DENV-2)
+participa en el procesamiento de la poliproteína viral, por lo
+que constituye una diana de interés para el estudio de posibles
+inhibidores. En este trabajo se utilizó un modelo de la proteasa
+en su conformación abierta e inactiva, cuyas regiones no resueltas
+se reconstruyeron mediante AlphaFold. Posteriormente, se
+realizaron las etapas de minimización de energía y equilibrio
+molecular, seguidas de una simulación de dinámica molecular de
+100 ns utilizando el campo de fuerza CHARMM36, con el propósito
+de examinar el comportamiento conformacional del sistema.
+
+La calidad estereoquímica del modelo inicial se examinó mediante
+diagramas de Ramachandran obtenidos con MolProbity, los cuales
+permiten evaluar la distribución de los ángulos diedros $\phi$
+y $\psi$ del esqueleto peptídico e identificar residuos con
+conformaciones poco habituales. Los resultados correspondientes
+al modelo antes de la minimización de energía se presentan en
+la Figura~\ref{fig:ramachandra}.PENDIENTE
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.95\textwidth]
+    {imagenes/Resu/corregida-corregida.png}
+    \caption{Diagramas de Ramachandran del modelo inicial de
+    la proteasa NS2B-NS3, antes de la minimización de energía,
+    obtenidos mediante MolProbity.}
+    \label{fig:ramachandra}
+\end{figure}
+
+% ==========================================================
+% PENDIENTE: DISCUSIÓN DEL RAMACHANDRAN INICIAL
+%
+% Resultados originales:
+% 237 residuos evaluados.
+% 92.0 % en regiones favorecidas (218/237).
+% 97.9 % en regiones permitidas (232/237).
+% Cinco residuos atípicos.
+%
+% Verificar la diferencia en el número de residuos evaluados
+% entre el modelo inicial y el modelo posterior a NPT.
+%
+% Una vez aclarada, incorporar aquí la discusión.
+% ==========================================================
+
+Después de las etapas de minimización y equilibrio molecular,
+se examinó nuevamente la distribución de los ángulos diedros
+del esqueleto peptídico. Los diagramas correspondientes a la
+estructura obtenida al finalizar el equilibrio isotérmico-
+isobárico (NPT) se presentan en la Figura~\ref{fig:ramachandra-2}.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.85\textwidth]
+    {imagenes/Resu/NPT.png}
+    \caption{Diagramas de Ramachandran de la proteasa NS2B-NS3
+    después de la etapa de equilibrio NPT, obtenidos mediante
+    MolProbity.}
+    \label{fig:ramachandra-2}
+\end{figure}
+
+% ==========================================================
+% PENDIENTE: DISCUSIÓN COMPARATIVA DE RAMACHANDRAN
+%
+% Resultados posteriores a NPT:
+% 121 residuos evaluados.
+% 86.8 % en regiones favorecidas (105/121).
+% 96.7 % en regiones permitidas (117/121).
+% Cuatro residuos atípicos.
+%
+% No concluir todavía que la calidad estereoquímica mejoró
+% o empeoró, debido a la diferencia entre los conjuntos
+% de residuos evaluados.
+% ==========================================================
+
+Una vez completadas las etapas de preparación y equilibrio,
+se analizó la evolución estructural de la proteasa durante
+los 100 ns de dinámica molecular. Para ello, se consideraron
+la desviación cuadrática media (RMSD), el radio de giro ($R_g$),
+el área superficial accesible al solvente (SASA) y el número
+de enlaces de hidrógeno intramoleculares. El análisis conjunto
+de estos parámetros permitió examinar los cambios
+conformacionales del sistema y su relación con la compactación
+y la organización interna de la proteína.
+
+La desviación cuadrática media (RMSD) de los átomos C$\alpha$
+permite evaluar los cambios conformacionales de la proteína
+respecto a una estructura de referencia, después del
+correspondiente alineamiento estructural. La evolución de este
+parámetro durante los 100 ns de simulación se presenta en la
+Figura~\ref{fig:rmsd-2fom}.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.85\textwidth]
+    {imagenes/Resu/rmsd-2.pdf}
+    \caption{Evolución temporal de la desviación cuadrática
+    media (RMSD) de los átomos C$\alpha$ de la proteasa
+    NS2B-NS3 durante 100 ns de dinámica molecular.}
+    \label{fig:rmsd-2fom}
+\end{figure}
+
+Durante los primeros nanosegundos se observa un incremento
+rápido del RMSD hasta alcanzar valores cercanos a 0.40 nm,
+lo que indica un alejamiento inicial de la conformación de
+referencia. Este comportamiento es compatible con un proceso
+de reorganización estructural durante las primeras etapas
+de la simulación, en el cual la proteína ajusta su
+conformación a las condiciones del entorno molecular.
+
+Posteriormente, entre los 10 y 40 ns, el RMSD presenta
+fluctuaciones principalmente alrededor de 0.40--0.45 nm,
+aunque sin establecer una meseta completamente uniforme.
+A partir de aproximadamente 45 ns se identifican variaciones
+de mayor amplitud, con valores cercanos a 0.65 nm alrededor
+de los 45--50 ns y nuevos incrementos entre los 75 y 85 ns.
+Estas fluctuaciones indican que la proteína experimenta
+cambios conformacionales apreciables durante la trayectoria,
+posiblemente relacionados con la movilidad de regiones
+flexibles o con reordenamientos entre sus segmentos
+estructurales.
+
+Hacia los últimos 15 ns, el RMSD disminuye nuevamente y
+presenta valores próximos a 0.40--0.45 nm. Este comportamiento
+indica que, después de las fluctuaciones observadas, la
+proteína adopta conformaciones con una desviación menor
+respecto a la estructura de referencia. Sin embargo, la
+presencia de diferentes intervalos de variación durante
+la trayectoria no permite establecer un equilibrio
+conformacional definitivo únicamente a partir de este
+parámetro.
+
+Las variaciones observadas en el RMSD reflejan que la
+proteína mantiene movilidad conformacional durante la
+simulación. No obstante, este parámetro describe cambios
+estructurales globales y no permite identificar por sí
+solo las regiones responsables de las fluctuaciones.
+Por esta razón, se complementó su análisis con el radio
+de giro y el área superficial accesible al solvente,
+con el propósito de examinar si los cambios
+conformacionales estuvieron acompañados de modificaciones
+en la compactación de la estructura.
+
+El radio de giro ($R_g$) describe la distribución espacial
+de la masa molecular respecto al centro de masa, mientras
+que el área superficial accesible al solvente (SASA)
+permite evaluar la superficie de la proteína expuesta
+al medio acuoso. La evolución de ambos parámetros durante
+los 100 ns de dinámica molecular se presenta en la
+Figura~\ref{fig:rg-sasa-2fom}.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.95\textwidth]
+    {imagenes/Resu/radio.pdf}
+    \caption{Evolución temporal del radio de giro ($R_g$)
+    y del área superficial accesible al solvente (SASA)
+    de la proteasa NS2B-NS3 durante 100 ns de dinámica
+    molecular.}
+    \label{fig:rg-sasa-2fom}
+\end{figure}
+
+El radio de giro presenta inicialmente valores cercanos
+a 1.90 nm, con fluctuaciones que alcanzan aproximadamente
+1.97 nm durante los primeros 15 ns. Posteriormente, se
+observa una disminución gradual, con valores mínimos
+próximos a 1.82 nm alrededor de los 50 ns. Durante la
+segunda mitad de la trayectoria, el parámetro fluctúa
+principalmente entre 1.84 y 1.88 nm, lo que sugiere
+que la proteína adopta una distribución espacial
+ligeramente más compacta respecto a los primeros
+instantes de la simulación.
+
+Por su parte, el SASA muestra una disminución desde
+valores iniciales cercanos a 155 nm$^2$ hacia una región
+de fluctuación situada aproximadamente entre 145 y
+150 nm$^2$. Esta reducción es consistente con la
+tendencia observada en el radio de giro, ya que una
+reorganización hacia conformaciones más compactas
+puede disminuir la superficie molecular accesible
+al solvente. Sin embargo, la disminución del SASA
+total no permite determinar qué grupos químicos
+redujeron su exposición ni demostrar específicamente
+un proceso de colapso hidrofóbico. Para establecerlo
+sería necesario distinguir las contribuciones polares
+y apolares a la superficie accesible.
+
+La correspondencia general entre ambos parámetros
+indica que, durante la simulación, la proteína
+experimenta una reorganización de su estructura global.
+Aunque esta tendencia resulta compatible con una
+compactación moderada, las fluctuaciones del RMSD
+muestran que dicha reorganización no implica
+necesariamente una disminución uniforme de la
+movilidad conformacional. En este contexto, se
+examinó la evolución de los enlaces de hidrógeno
+intramoleculares, con el propósito de evaluar el
+comportamiento de una de las interacciones que
+contribuyen al mantenimiento de la estructura proteica.
+
+La Figura~\ref{fig:hbond-2fom} presenta la evolución
+temporal del número de enlaces de hidrógeno
+intramoleculares durante los 100 ns de dinámica
+molecular.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.75\textwidth]
+    {imagenes/Resu/hidrogeno.pdf}
+    \caption{Evolución temporal del número de enlaces
+    de hidrógeno intramoleculares de la proteasa
+    NS2B-NS3 durante 100 ns de dinámica molecular.}
+    \label{fig:hbond-2fom}
+\end{figure}
+
+A lo largo de la trayectoria se observa una población
+variable de enlaces de hidrógeno, con valores que se
+concentran principalmente alrededor de 130--160
+interacciones. Entre aproximadamente 40 y 60 ns
+se aprecia un incremento temporal en el número
+de estas interacciones, alcanzando valores cercanos
+a 165--170 enlaces, seguido de fluctuaciones y una
+disminución hacia el final de la simulación.
+
+Este comportamiento indica que la red de enlaces
+de hidrógeno intramoleculares se reorganiza
+continuamente durante la evolución conformacional
+de la proteína. El incremento observado en la
+región intermedia de la trayectoria coincide
+temporalmente con la disminución del radio de
+giro, lo que resulta compatible con cambios en
+los contactos internos asociados con la
+reorganización estructural. No obstante, esta
+coincidencia no demuestra una relación causal
+directa entre el aumento de enlaces de hidrógeno
+y la compactación del sistema, debido a que ambas
+propiedades pueden responder simultáneamente
+a otros movimientos conformacionales.
+
+En conjunto, los resultados del RMSD, el radio de
+giro, el SASA y los enlaces de hidrógeno muestran
+que la proteasa NS2B-NS3 experimenta fluctuaciones
+y reordenamientos conformacionales apreciables
+durante la simulación. La disminución moderada
+del radio de giro y de la superficie accesible
+al solvente sugiere una tendencia hacia
+conformaciones relativamente más compactas,
+mientras que la persistencia de enlaces de
+hidrógeno indica que las interacciones
+intramoleculares continúan presentes a lo
+largo de la trayectoria.
+
+Estos resultados permiten caracterizar el
+comportamiento del modelo proteico bajo las
+condiciones simuladas y proporcionan una
+referencia estructural para los estudios
+posteriores de interacción con los derivados
+de fullereno funcionalizados con glicina.
+Sin embargo, la identificación de una
+conformación representativa para el
+acoplamiento molecular debe considerar la
+variabilidad observada durante la trayectoria,
+especialmente si se pretende evaluar regiones
+de unión sensibles a los movimientos
+de la proteína.
+
+
+
+\section{Evaluación del acoplamiento molecular}
+\label{sec:acoplamiento_molecular}
+
+Con el propósito de explorar el reconocimiento molecular de la proteasa NS2B-NS3 del virus del dengue serotipo 2 (DENV-2), se realizaron estudios de acoplamiento molecular mediante AutoDock Vina. Se consideraron tanto la región ortostérica, asociada con el sitio catalítico de la enzima, como una región propuesta de unión alostérica. Inicialmente, se evaluaron dos compuestos de referencia, un derivado de benzamida y el inhibidor 246DA, con la finalidad de examinar los patrones de interacción característicos de ambas regiones. Posteriormente, se estudió el comportamiento del derivado de fullereno funcionalizado con cuatro unidades de glicina, C$_{60}$(Gly)$_4$, mediante acoplamiento ciego y acoplamientos dirigidos hacia las cavidades seleccionadas.
+
+Los cálculos se realizaron con una exhaustividad de 80 y se analizaron 100 poses para cada sistema. Las puntuaciones obtenidas mediante AutoDock Vina se utilizaron como un criterio aproximado para comparar las conformaciones propuestas dentro de las condiciones de cálculo empleadas. Asimismo, las poses seleccionadas se examinaron mediante PyMOL y Discovery Studio Visualizer para identificar los residuos próximos al ligando y caracterizar los contactos no covalentes. Es importante señalar que las puntuaciones de acoplamiento constituyen estimaciones computacionales y no equivalen directamente a valores experimentales de energía libre de unión o afinidad.
+
+El primer sistema evaluado correspondió al derivado de benzamida, cuyo acoplamiento se dirigió hacia la región propuesta como alostérica de la proteasa, estableciendo un umbral de RMSD de 5~\AA{} como criterio de diferenciación entre las poses generadas. La representación tridimensional de una de las conformaciones obtenidas se presenta en la Figura~\ref{fig:benzamida-3d}, donde se observa la disposición del ligando dentro de la cavidad y su proximidad con diferentes residuos aminoacídicos.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.95\textwidth]{imagenes/Resu/benza.pdf}
+    \caption{Representación tridimensional del acoplamiento molecular del derivado de benzamida en la región propuesta como alostérica de la proteasa NS2B--NS3. Se muestran los contactos no covalentes identificados y sus distancias expresadas en \AA.}
+    \label{fig:benzamida-3d}
+\end{figure}
+
+El análisis de las 100 poses permitió identificar tres clústeres conformacionales, correspondientes a 74 poses con un valor de $-6.70$~kcal/mol, 23 poses con $-6.00$~kcal/mol y tres poses con $-5.80$~kcal/mol, como se presenta en el histograma de la Figura~\ref{fig:benzamida-contactos}. El valor más negativo correspondió a $-6.70$~kcal/mol y fue también el más frecuente entre las poses analizadas. Esta distribución indica que, bajo las condiciones de búsqueda utilizadas, AutoDock Vina identificó repetidamente poses con energías de acoplamiento estimadas favorables dentro de la región alostérica.
+
+Si bien se obtuvieron tres clústeres conformacionales, la diferencia entre el valor más favorable y el menos favorable fue de solamente 0.90~kcal/mol. Las diferencias observadas podrían estar relacionadas con variaciones en la orientación espacial del derivado de benzamida dentro de la cavidad, así como con modificaciones en la disposición de sus grupos funcionales respecto a los residuos circundantes. No obstante, el predominio de las poses con una energía de acoplamiento estimada de $-6.70$~kcal/mol muestra una mayor recurrencia de poses con este valor bajo las condiciones específicas del procedimiento de búsqueda.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.85\textwidth]{imagenes/Resu/benza-3.png}
+    \caption{Distribución de las 100 poses del derivado de benzamida según las puntuaciones de acoplamiento obtenidas mediante AutoDock Vina.}
+    \label{fig:benzamida-contactos}
+\end{figure}
+
+La caracterización de los contactos no covalentes de la conformación representada en la Figura~\ref{fig:benzamida-3d} permitió identificar interacciones con Ala164, Asn152, Asp75, Lys74 y Val154, cuyas distancias se presentan en la Tabla~\ref{tab:interacciones-2fom}. Entre los contactos polares destacan los puentes de hidrógeno asignados a Ala164, Asn152 y Asp75, con distancias de 2.07, 2.52 y 2.12 \AA, respectivamente. La presencia de estas interacciones sugiere que diferentes grupos funcionales del ligando participan en su orientación dentro de la cavidad mediante contactos con regiones polares de la proteína.
+
+\begin{table}[H]
+    \centering
+    \caption{Interacciones no covalentes y distancias de contacto identificadas para el derivado de benzamida en la proteasa NS2B-NS3.}
+    \label{tab:interacciones-2fom}
+    \footnotesize
+    \renewcommand{\arraystretch}{1.15}
+    \begin{tabular}{llcl}
+        \toprule
+        Interacción & Residuo & Distancia (\AA) & Región asociada \\
+        \midrule
+        Puente de hidrógeno & Ala164 & 2.07 & Sitio de unión \\
+                            & Asn152 & 2.52 & Sitio de unión \\
+                            & Asp75  & 2.12 & Tríada catalítica \\
+        \midrule
+        $\pi$-catión & Lys74 & 2.62 & Entorno del sitio activo \\
+                     & Lys74 & 4.27 & Entorno del sitio activo \\
+        \midrule
+        Contacto hidrofóbico & Val154 & 4.91 & Región hidrofóbica \\
+                            & Val154 & 5.16 & Región hidrofóbica \\
+                            & Val154 & 5.40 & Región hidrofóbica \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+La interacción con Asn152 resulta particularmente interesante debido a la participación propuesta de este residuo en la organización conformacional de la proteasa y en el reconocimiento de determinados inhibidores alostéricos. Asimismo, el contacto con Asp75, integrante de la tríada catalítica, indica que la conformación obtenida se aproxima a una región funcionalmente relevante de la enzima.
+Adicionalmente, se identificaron dos contactos clasificados como interacciones $\pi$-catión con Lys74, a distancias de 2.62 y 4.27 \AA. Estas interacciones son compatibles con la proximidad entre el sistema aromático del ligando y la cadena lateral cargada positivamente de dicho residuo. Por otra parte, Val154 presentó tres contactos hidrofóbicos entre 4.91 y 5.40 \AA, lo que sugiere una contribución adicional de las regiones no polares al reconocimiento molecular.
+
+En conjunto, la conformación analizada presenta una combinación de interacciones polares y contactos hidrofóbicos que permite describir un modo de acomodación del derivado de benzamida en la cavidad estudiada. Algunos de los residuos identificados coinciden con regiones funcionales descritas para la proteasa NS2B-NS3, estos resultados deben interpretarse como una propuesta estructural de unión.
+\newpage
+Como segundo sistema de referencia se evaluó el compuesto 246DA mediante acoplamiento dirigido hacia la región ortostérica, estableciendo un umbral de RMSD de 8~\AA{} como criterio de diferenciación entre las poses generadas. Su disposición tridimensional dentro del entorno catalítico se presenta en la Figura~\ref{fig:246-3d}. A diferencia del sistema anterior, este cálculo se centró en la región asociada con el reconocimiento del sustrato y la actividad proteolítica de la enzima.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.95\textwidth]{imagenes/Resu/246.pdf}
+    \caption{Representación tridimensional del acoplamiento molecular del compuesto de referencia 246DA en la región ortostérica de la proteasa NS2B-NS3. Se muestran los contactos identificados y sus distancias expresadas en \AA.}
+    \label{fig:246-3d}
+\end{figure}
+
+El análisis de las 100 poses permitió identificar dos clústeres conformacionales: 23 poses con $-6.00$ kcal/mol y 77 poses con $-5.80$ kcal/mol, como se observa en el histograma de la Figura~\ref{fig:246-contactos}. Aunque el valor más negativo correspondió al primer clúster, la mayor frecuencia se registró para $-5.80$ kcal/mol. La diferencia entre ambas energías de acoplamiento estimadas fue de 0.20 kcal/mol, por lo que resulta conveniente considerar que la función de puntuación utilizada presenta una capacidad limitada para discriminar diferencias energéticas tan pequeñas.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.85\textwidth]{imagenes/Resu/246-1.png}
+    \caption{Distribución de las 100 poses del compuesto 246DA según las puntuaciones de acoplamiento obtenidas mediante AutoDock Vina.}
+    \label{fig:246-contactos}
+\end{figure}
+
+Para la caracterización estructural se consideró una pose perteneciente al clúster con una energía de acoplamiento estimada de $-5.80$ kcal/mol, con el propósito de examinar su orientación y los contactos establecidos dentro de la región ortostérica. Esta selección permitió identificar interacciones con residuos próximos al entorno catalítico, sin asumir que el mayor número de poses del clúster corresponde necesariamente a una mayor probabilidad termodinámica de dicha conformación.
+
+Los contactos identificados se presentan en la Tabla~\ref{tab:interacciones-pose83}. Se observó una interacción clasificada como enlace de hidrógeno de carbono con Asn152 a 3.76 \AA, así como dos contactos de tipo $\pi$-anión con Asp75, a distancias de 3.28 y 3.88 \AA. Adicionalmente, se identificaron interacciones $\pi$-sigma con Val154 e His51, junto con contactos hidrofóbicos que involucraron Trp50, Lys74 y Val154.
+
+\begin{table}[H]
+    \centering
+    \caption{Interacciones no covalentes y distancias de contacto identificadas para el compuesto 246DA en la región ortostérica de la proteasa NS2B-NS3.}
+    \label{tab:interacciones-pose83}
+    \footnotesize
+    \renewcommand{\arraystretch}{1.15}
+    \begin{tabular}{llcl}
+        \toprule
+        Interacción & Residuo & Distancia (\AA) & Región asociada \\
+        \midrule
+        Enlace C--H & Asn152 & 3.76 & Sitio de unión \\
+        \midrule
+        $\pi$-anión & Asp75 & 3.28 & Tríada catalítica \\
+                    & Asp75 & 3.88 & Tríada catalítica \\
+        \midrule
+        $\pi$-sigma & Val154 & 3.07 & Región hidrofóbica \\
+                    & His51  & 3.85 & Tríada catalítica \\
+        \midrule
+        Contacto hidrofóbico & Trp50  & 4.03 & Región hidrofóbica \\
+                            & Lys74  & 4.42 & Entorno del sitio activo \\
+                            & Val154 & 4.72 & Región hidrofóbica \\
+                            & Val154 & 5.32 & Región hidrofóbica \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+La proximidad del compuesto 246DA con His51 y Asp75 resulta relevante debido a que ambos residuos forman parte de la tríada catalítica de la proteasa. Las interacciones identificadas en esta pose corresponden principalmente a contactos de tipo $\pi$ y a interacciones hidrofóbicas.
+
+Por otra parte, la presencia de contactos con Val154 y Trp50 sugiere que las regiones hidrofóbicas también participan en la acomodación del ligando. En conjunto, los resultados muestran que el compuesto 246DA puede adoptar una orientación próxima a residuos funcionalmente relevantes del sitio activo bajo las condiciones del cálculo.
+\newpage
+
+Una vez caracterizados los compuestos de referencia, se evaluó el derivado C$_{60}$(Gly)$_4$ mediante acoplamiento ciego, con la finalidad de explorar posibles regiones de interacción sin restringir inicialmente la búsqueda a una cavidad específica. Para este análisis se estableció un umbral de RMSD de 4~\AA{} como criterio de diferenciación entre las poses generadas. La Figura~\ref{fig:ciego-perfil} muestra la disposición tridimensional de una de las poses obtenidas y los contactos identificados con residuos de la proteína.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.95\textwidth]{imagenes/Resu/ciego.pdf}
+    \caption{Representación tridimensional de una pose obtenida mediante acoplamiento ciego del derivado C$_{60}$(Gly)$_4$ con la proteasa NS2B-NS3.}
+    \label{fig:ciego-perfil}
+\end{figure}
+
+El análisis de las 100 poses generadas permitió identificar tres clústeres conformacionales, correspondientes a 61 poses con $-8.60$~kcal/mol, 22 poses con $-8.20$~kcal/mol y 17 poses con $-8.10$~kcal/mol, como se presenta en el histograma de la Figura~\ref{fig:ciego-contactos}. El valor más negativo, de $-8.60$~kcal/mol, también fue el de mayor frecuencia. Este resultado indica que, dentro del espacio de búsqueda considerado, el programa identificó repetidamente poses con energías de acoplamiento estimadas más favorables que las registradas para los otros clústeres del mismo cálculo.
+
+La distribución de las poses en estos clústeres sugiere la presencia de un conjunto predominante de conformaciones con afinidad relativa más favorable, acompañado por otros clústeres menos favorecidos energéticamente. Considerando el umbral de RMSD de 4~\AA{}, estas diferencias reflejan la obtención de poses diferenciables estructuralmente dentro del espacio de búsqueda explorado. No obstante, la cercanía entre los valores de energía indica que las poses obtenidas corresponden a arreglos conformacionales relacionados, más que a modos de unión completamente distintos.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.85\textwidth]{imagenes/Resu/ciego.png}
+    \caption{Distribución de las 100 poses obtenidas mediante acoplamiento ciego del derivado C$_{60}$(Gly)$_4$, agrupadas según su puntuación de AutoDock Vina.}
+    \label{fig:ciego-contactos}
+\end{figure}
+
+La conformación seleccionada para el análisis de contactos presentó interacciones con Lys74, Asp174, Asn167, Gly48 y Trp83, cuyos valores se resumen en la Tabla~\ref{tab:interacciones-pose72}. Se identificó un puente de hidrógeno con Lys74 a 2.92 \AA, así como contactos clasificados como enlaces de hidrógeno de carbono con Asp174, Asn167 y Gly48, a distancias de 3.26, 3.40 y 3.78 \AA, respectivamente.
+
+\begin{table}[H]
+    \centering
+    \caption{Interacciones no covalentes y distancias de contacto identificadas en el acoplamiento ciego del derivado C$_{60}$(Gly)$_4$ con la proteasa NS2B-NS3.}
+    \label{tab:interacciones-pose72}
+    \footnotesize
+    \renewcommand{\arraystretch}{1.15}
+    \begin{tabular}{llcl}
+        \toprule
+        Interacción & Residuo & Distancia (\AA) & Región asociada \\
+        \midrule
+        Puente de hidrógeno & Lys74 & 2.92 & Entorno del sitio activo \\
+        \midrule
+        Enlace C--H & Asp174 & 3.26 & Sitio de unión \\
+                    & Asn167 & 3.40 & Sitio de unión \\
+                    & Gly48  & 3.78 & Sitio de unión \\
+        \midrule
+        Contacto $\pi$-alquilo & Trp83 & 5.24 & Región hidrofóbica \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+La interacción con Lys74 sugiere que los sustituyentes de glicina pueden contribuir al reconocimiento de regiones polares próximas al entorno del sitio activo. Por su parte, los contactos con Asp174, Asn167 y Gly48 muestran la participación de otros segmentos de la proteína en la orientación del aducto. Estas interacciones son compatibles con la presencia de grupos funcionales polares en la superficie del derivado, aunque su contribución individual a la estabilidad del complejo no puede cuantificarse únicamente a partir de las distancias observadas.
+
+Adicionalmente, se identificó un contacto de tipo $\pi$-alquilo con Trp83 a una distancia de 5.24 \AA, lo que indica proximidad entre una región del sistema carbonoso y el entorno de este residuo aromático. La combinación de contactos polares y no polares resulta coherente con la estructura del C$_{60}$(Gly)$_4$, en la cual el núcleo de fullereno y los sustituyentes de glicina presentan características químicas diferentes.
+
+En conjunto, el acoplamiento ciego permitió identificar una conformación del derivado próxima a residuos asociados con el entorno funcional de la proteasa, con una energía de acoplamiento estimada mínima de $-8.60$ kcal/mol. Por ello, se realizaron cálculos dirigidos hacia las regiones alostérica y ortostérica para examinar de manera más específica el comportamiento del aducto en ambas cavidades.
+\newpage
+
+En primer lugar, el C$_{60}$(Gly)$_4$ se evaluó mediante 
+acoplamiento dirigido hacia la región propuesta como 
+alostérica, utilizando las mismas condiciones generales 
+de búsqueda y estableciendo un umbral de RMSD de 4~\AA{} 
+como criterio de diferenciación entre las poses. La 
+Figura~\ref{fig:alosterico-perfil} presenta la disposición 
+tridimensional de la conformación seleccionada dentro 
+de esta región.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.95\textwidth]{imagenes/Resu/repor-c60.pdf}
+    \caption{Representación tridimensional del acoplamiento dirigido del derivado C$_{60}$(Gly)$_4$ hacia la región propuesta como alostérica de la proteasa NS2B-NS3.}
+    \label{fig:alosterico-perfil}
+\end{figure}
+
+El análisis de las 100 poses permitió identificar dos clústeres conformacionales: 14 poses con $-3.80$ kcal/mol y 86 poses con $-3.60$ kcal/mol, como se observa en el histograma de la Figura~\ref{fig:alosterico-contactos}. La diferencia entre ambos valores fue de solamente 0.20 kcal/mol, las energías de acoplamiento estimadas fueron similares. Este resultado indica que la región alostérica examinada ofreció un ajuste favorable, bajo las condiciones específicas del cálculo.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.85\textwidth]{imagenes/Resu/alo-resu-c60.png}
+    \caption{Distribución de las 100 poses del derivado C$_{60}$(Gly)$_4$ obtenidas mediante acoplamiento dirigido hacia la región alostérica.}
+    \label{fig:alosterico-contactos}
+\end{figure}
+
+Para la caracterización de los contactos se consideró una pose perteneciente al clúster con una energía de acoplamiento estimada de $-3.60$ kcal/mol. El análisis permitió identificar dos puentes de hidrógeno con Asn167 y Trp83, a distancias de 2.34 y 2.32 \AA, respectivamente, así como un contacto de hidrógeno de carbono con Gly87 a 3.67 \AA. Adicionalmente, se observaron contactos hidrofóbicos con Leu76, Trp69 y Lys74, cuyos valores se presentan en la Tabla~\ref{tab:interacciones-pose61}.
+
+\begin{table}[H]
+    \centering
+    \caption{Interacciones no covalentes y distancias de contacto identificadas para el derivado C$_{60}$(Gly)$_4$ en la región alostérica de la proteasa NS2B-NS3.}
+    \label{tab:interacciones-pose61}
+    \footnotesize
+    \renewcommand{\arraystretch}{1.15}
+    \begin{tabular}{llcl}
+        \toprule
+        Interacción & Residuo & Distancia (\AA) & Región asociada \\
+        \midrule
+        Puente de hidrógeno & Asn167 & 2.34 & Sitio de unión \\
+                            & Trp83  & 2.32 & Región hidrofóbica \\
+        \midrule
+        Enlace C--H & Gly87 & 3.67 & Sitio de unión \\
+        \midrule
+        Contacto hidrofóbico & Leu76 & 4.78 & Región hidrofóbica \\
+                            & Trp69 & 5.22 & Región hidrofóbica \\
+                            & Lys74 & 6.12 & Entorno del sitio activo \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+Los puentes de hidrógeno identificados sugieren que los grupos funcionales de los sustituyentes de glicina pueden participar en el reconocimiento de residuos próximos a la cavidad. Por otra parte, los contactos con Leu76 y Trp69 muestran que el sistema carbonoso también establece proximidad con regiones de carácter hidrofóbico. Debido a que la geometría y el volumen del derivado pueden condicionar su orientación dentro del espacio disponible.
+
+Al comparar estos resultados con los obtenidos para el derivado de benzamida en la región alostérica, se observa una diferencia importante en las energías de acoplamiento estimadas. Mientras que la benzamida alcanzó un valor mínimo de $-6.70$ kcal/mol, el C$_{60}$(Gly)$_4$ presentó un mínimo de $-3.60$ kcal/mol. Esta diferencia de 3.1 kcal/mol en las energías de acoplamiento estimadas favorece al compuesto de referencia.
+
+También se observaron diferencias en los patrones de contacto. La benzamida presentó interacciones con Asn152, Asp75, Ala164 y Lys74, mientras que el derivado de fullereno mostró contactos principalmente con Asn167, Trp83, Gly87, Leu76 y Trp69. Esta distribución sugiere que ambos compuestos adoptan orientaciones diferentes dentro de la región estudiada y reconocen entornos locales distintos.
+
+La diferencia puede relacionarse con las características estructurales de los ligandos, particularmente con el mayor volumen del núcleo de fullereno y la disposición espacial de sus cuatro sustituyentes de glicina. Los resultados permiten proponer una menor compatibilidad del C$_{60}$(Gly)$_4$ con la región alostérica evaluada.
+
+\newpage
+Posteriormente, se examinó el acoplamiento dirigido del 
+C$_{60}$(Gly)$_4$ hacia la región ortostérica de la proteasa. 
+La conformación seleccionada se presenta en la 
+Figura~\ref{fig:ortosterico-perfil-2}, donde se observa la 
+proximidad del derivado con residuos pertenecientes al entorno 
+catalítico y con otras regiones que delimitan el sitio de unión.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.95\textwidth]{imagenes/Resu/orto-1.pdf}
+    \caption{Representación tridimensional del acoplamiento 
+    dirigido del derivado C$_{60}$(Gly)$_4$ hacia la región 
+    ortostérica de la proteasa NS2B--NS3.}
+    \label{fig:ortosterico-perfil-2}
+\end{figure}
+
+El análisis de las 100 poses obtenidas permitió identificar un único clúster conformacional con una energía de acoplamiento estimada de $-7.90$~kcal/mol para la totalidad de las poses consideradas. Para este sistema se estableció un umbral de RMSD de 4~\AA{} como criterio de diferenciación entre las poses. Si bien las conformaciones obtenidas presentan una localización similar dentro de la región ortostérica, se observan variaciones en la orientación espacial del derivado, particularmente en la disposición de los grupos glicina respecto a los residuos que delimitan el sitio de unión.
+
+Este comportamiento podría estar relacionado con la 
+geometría aproximadamente esférica del núcleo fullerénico, 
+la cual permite adoptar distintas orientaciones dentro 
+de una misma región de la proteasa. De esta manera, las 
+variaciones en la orientación del derivado podrían modificar 
+la distribución de los contactos intermoleculares sin 
+producir diferencias apreciables en la energía de acoplamiento estimada.
+
+La caracterización de los contactos no covalentes de la 
+pose seleccionada mostró una red de interacciones polares 
+con His51, Asp75, Gly133, Thr134 y Gly153. Las distancias 
+correspondientes fueron de 2.05, 2.83, 2.07, 2.63 y 
+2.15~\AA, respectivamente, como se presenta en la 
+Tabla~\ref{tab:interacciones-pose1}.
+
+Resulta de particular interés la proximidad del derivado 
+con His51 y Asp75, debido a que ambos residuos forman 
+parte de la tríada catalítica de la proteasa NS3, junto 
+con Ser135. La presencia de estos contactos, además de 
+las interacciones establecidas con los residuos 
+circundantes, sugiere que el derivado podría ocupar una 
+región relevante para el reconocimiento del sustrato. 
+\begin{table}[H]
+    \centering
+    \caption{Interacciones no covalentes y distancias de contacto identificadas para el derivado C$_{60}$(Gly)$_4$ en la región ortostérica de la proteasa NS2B-NS3.}
+    \label{tab:interacciones-pose1}
+    \footnotesize
+    \renewcommand{\arraystretch}{1.15}
+    \begin{tabular}{llcl}
+        \toprule
+        Interacción & Residuo & Distancia (\AA) & Región asociada \\
+        \midrule
+        Puente de hidrógeno & His51  & 2.05 & Tríada catalítica \\
+                            & Asp75  & 2.83 & Tríada catalítica \\
+                            & Gly133 & 2.07 & Hueco oxianiónico \\
+                            & Thr134 & 2.63 & Sitio de unión \\
+                            & Gly153 & 2.15 & Sitio de unión \\
+        \midrule
+        Contacto hidrofóbico & Val155 & 4.02 & Región hidrofóbica \\
+                            & Tyr161 & 4.72 & Región hidrofóbica \\
+                            & Tyr161 & 5.24 & Región hidrofóbica \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+La proximidad del derivado con His51 y Asp75 resulta especialmente relevante, debido a que ambos residuos forman parte de la tríada catalítica de la proteasa. Asimismo, el contacto identificado con Gly133, perteneciente al entorno del hueco oxianiónico, indica que la conformación obtenida se extiende hacia una región relacionada con el reconocimiento y la estabilización de intermediarios durante la catálisis proteolítica.
+
+Los contactos adicionales con Thr134 y Gly153 sugieren que los sustituyentes de glicina participan en el reconocimiento de diferentes segmentos que delimitan la cavidad ortostérica. La presencia de varias interacciones polares de corta distancia es compatible con una orientación del aducto que aproxima sus grupos funcionales al entorno catalítico.
+
+Por otra parte, se identificaron contactos hidrofóbicos con Val155 y Tyr161, a distancias de 4.02, 4.72 y 5.24 \AA. Estas interacciones muestran la participación de regiones no polares en la acomodación del núcleo carbonoso del fullereno. De esta manera, la conformación seleccionada combina contactos polares asociados con los sustituyentes de glicina y contactos hidrofóbicos relacionados con el sistema de carbono, lo que resulta coherente con la composición estructural del derivado.
+
+Al comparar el comportamiento del C$_{60}$(Gly)$_4$ con el compuesto de referencia 246DA en la región ortostérica, se observa que el derivado de fullereno alcanzó una energía de acoplamiento estimada más negativa, de $-7.90$ kcal/mol, frente a los valores de $-6.00$ y $-5.80$ kcal/mol registrados para el inhibidor de referencia. Esta diferencia indica que la función de puntuación utilizada favoreció las poses obtenidas para el C$_{60}$(Gly)$_4$ dentro de las condiciones de cálculo empleadas. No obstante, las diferencias de tamaño, flexibilidad, solvatación y composición química entre ambos ligandos pueden influir en las energías de acoplamiento estimadas, por lo que no es adecuado interpretar directamente este resultado como una mayor potencia inhibitoria.
+
+La comparación de los contactos también mostró diferencias en el reconocimiento del entorno catalítico. En la pose analizada del compuesto 246DA se identificaron contactos de tipo $\pi$ con His51 y Asp75, mientras que el C$_{60}$(Gly)$_4$ presentó interacciones clasificadas como puentes de hidrógeno con ambos residuos y con Gly133. Esta distribución sugiere que el derivado de fullereno puede adoptar una orientación que aproxima sus sustituyentes polares a diferentes componentes funcionales del sitio activo.
+
+Asimismo, mientras que el compuesto 246DA presentó contactos hidrofóbicos con Trp50 y Val154, el derivado de fullereno mostró interacciones con Val155 y Tyr161. Estas diferencias indican que ambos ligandos reconocen regiones parcialmente distintas del entorno ortostérico, lo que puede estar relacionado con sus características geométricas y químicas. Sin embargo, los resultados no permiten establecer que alguno de los dos compuestos presente un mecanismo de inhibición más eficaz sin contar con evidencia experimental complementaria.
+
+La comparación de las tres regiones aplicados al C$_{60}$(Gly)$_4$ muestra que el acoplamiento ciego produjo la energía de acoplamiento estimada más negativa, de $-8.60$ kcal/mol, seguido del acoplamiento dirigido hacia la región ortostérica, con $-7.90$ kcal/mol, mientras que la región alostérica presentó un mínimo de $-3.80$ kcal/mol. Esta tendencia sugiere que, dentro de las regiones y condiciones de búsqueda consideradas, el derivado presenta poses computacionalmente más favorables en el entorno identificado durante el acoplamiento ciego y en la región ortostérica que en la cavidad alostérica evaluada.
+
+
+En conjunto, los estudios de acoplamiento molecular muestran que la funcionalización del fullereno con cuatro unidades de glicina permite generar conformaciones con contactos tanto polares como hidrofóbicos en diferentes regiones de la proteasa NS2B-NS3. Particularmente, el acoplamiento dirigido hacia la región ortostérica identificó una pose con interacciones próximas a His51, Asp75 y Gly133, residuos asociados con el funcionamiento del sitio catalítico. Estos resultados proporcionan una base estructural para considerar al C$_{60}$(Gly)$_4$ como un sistema de interés para estudios posteriores de reconocimiento molecular.
+Para examinar la distribución local de la movilidad, se analizaron las fluctuaciones de los átomos C$\alpha$ mediante RMSF (Figura~\ref{fig:RMSF}). Los perfiles muestran que las fluctuaciones no se distribuyen uniformemente a lo largo de la secuencia. Alrededor del índice 40, el sistema con C$_{60}$(Gly)$_4$ en la región ortostérica presenta un máximo próximo a 1.0~nm, superior al observado en los demás sistemas. Asimismo, alrededor de los índices 60--70 se observa un incremento pronunciado en las fluctuaciones de todos los sistemas, región que corresponde al extremo C-terminal del cofactor NS2B. La elevada movilidad de este segmento puede estar relacionada con su flexibilidad conformacional y con la menor restricción estructural característica de las regiones terminales.
+
+Posteriormente, se representan los residuos correspondientes a la proteasa NS3, cuyas fluctuaciones son considerablemente menores en buena parte del intervalo comprendido entre los índices 70 y 220. No obstante, se observan incrementos locales en la movilidad de la proteína libre (Apo), particularmente alrededor de los índices 150 y 180--190, alcanzando en esta última región valores cercanos a 0.5~nm, mientras que los sistemas en presencia de ligando presentan, en general, fluctuaciones inferiores.
+
+Hacia el extremo C-terminal de la proteasa NS3 se observa nuevamente un incremento pronunciado de las fluctuaciones, alcanzando valores próximos a 1.5~nm en varios de los sistemas. Sin embargo, resulta interesante observar que el sistema con C$_{60}$(Gly)$_4$ obtenido mediante acoplamiento ciego presenta fluctuaciones de menor amplitud, cercanas a 0.5--0.6~nm en esta región. Este comportamiento también se aprecia a lo largo de buena parte de la secuencia de NS3, desde la región posterior al extremo C-terminal del cofactor NS2B hasta el término de la cadena de la proteasa.
+
+La menor movilidad observada en el sistema obtenido mediante acoplamiento ciego sugiere que la presencia y disposición espacial del C$_{60}$(Gly)$_4$ podría favorecer una mayor restricción de los movimientos locales de la proteína, posiblemente como consecuencia de las interacciones establecidas entre el ligando y los residuos circundantes. No obstante, la disminución de las fluctuaciones no implica necesariamente una mayor estabilidad estructural global, por lo que resulta conveniente complementar estos resultados con el análisis de las interacciones proteína-ligando y de los movimientos conformacionales colectivos.
+\section{Análisis de correlación cruzada dinámica}
+\label{sec:dccm}
+
+Con la finalidad de examinar el comportamiento de los movimientos colectivos de la proteasa NS2B-NS3 y determinar las posibles modificaciones asociadas con la presencia de los ligandos, se realizó un análisis de correlación cruzada dinámica (\textit{Dynamic Cross-Correlation Matrix}, DCCM) a partir de las trayectorias de dinámica molecular de 100 ns. Este análisis permite identificar la relación entre las fluctuaciones de diferentes residuos de la proteína, distinguiendo movimientos correlacionados, representados mediante valores positivos, y movimientos anticorrelacionados, asociados con valores negativos. Los valores próximos a cero indican una correlación lineal reducida entre las fluctuaciones consideradas.
+
+Las matrices correspondientes a la proteína libre y a los cinco sistemas proteína--ligando se presentan en la Figura~\ref{fig:DDCM}. Su comparación permite examinar tanto la conservación de los patrones de movimiento presentes en la estructura de referencia como las diferencias que aparecen en los sistemas con los compuestos de benzamida, 246DA y C$_{60}$(Gly)$_4$.
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.85\textwidth]{imagenes/Resu/dccm-nuevo.pdf}
+    \caption{Matrices de correlación cruzada dinámica (DCCM) obtenidas a partir de las trayectorias de 100 ns de la proteasa NS2B-NS3. \textbf{a)} C$_{60}$(Gly)$_4$ en la región alostérica; \textbf{b)} derivado de benzamida en la región alostérica; \textbf{c)} C$_{60}$(Gly)$_4$ en la región ortostérica; \textbf{d)} compuesto 246DA en la región ortostérica; \textbf{e)} C$_{60}$(Gly)$_4$ en la conformación obtenida mediante acoplamiento ciego; y \textbf{f)} proteína libre (Apo). Los tonos rojos representan correlaciones positivas, mientras que los azules corresponden a movimientos anticorrelacionados.}
+    \label{fig:DDCM}
+\end{figure}
+
+En la Figura~\ref{fig:DDCM} se presentan las matrices de correlación cruzada dinámica (DCCM) obtenidas a partir de las trayectorias de 100 ns de la proteasa NS2B-NS3 del DENV-2, tanto en ausencia de ligando como en presencia de los compuestos localizados en las diferentes regiones de acoplamiento. Mediante este análisis se evaluó la coordinación de los movimientos entre los residuos de la proteína, considerando que los valores positivos indican movimientos correlacionados, los valores negativos corresponden a movimientos anticorrelacionados y los valores cercanos a cero representan una baja correlación entre sus desplazamientos. Con la finalidad de identificar las modificaciones en el comportamiento dinámico de la proteasa asociadas con la presencia de los ligandos, se estableció el sistema apo como referencia para la comparación de los sistemas alostéricos, ortostéricos y del acoplamiento ciego.
+
+En el sistema apo (Figura~\ref{fig:DDCM}(f)) se observaron bloques de correlación positiva dentro de la subunidad NS3, acompañados de regiones con correlaciones negativas y valores cercanos a cero, lo que evidencia la existencia de diferentes patrones de coordinación entre los movimientos de los residuos que constituyen la proteasa. Particularmente, las regiones correspondientes a Gly148, Asn152 e Ile165 presentaron segmentos con movimientos positivamente correlacionados, mientras que otras regiones mostraron un comportamiento heterogéneo. Por otro lado, entre los residuos que constituyen la tríada catalítica se observó una correlación positiva entre las regiones correspondientes a His51 y Asp75, mientras que la región correspondiente a Ser135 presentó correlaciones de menor intensidad, e incluso ligeramente negativas, respecto a otros segmentos asociados con el sitio catalítico.
+
+A partir de este comportamiento, se analizaron los sistemas correspondientes al acoplamiento alostérico del derivado C$_{60}$(Gly)$_4$ y de la benzamida (Figura~\ref{fig:DDCM}(a) y (b), respectivamente), considerando particularmente las regiones correspondientes a los residuos Leu76, Glu86, Glu88, Gly148, Asn152 e Ile165 de la subunidad NS3. En el sistema asociado con la benzamida se observó un incremento en la extensión e intensidad de determinadas regiones con correlación positiva respecto al sistema apo. Particularmente, la región correspondiente a Ile165 con Leu76 presentó segmentos positivamente correlacionados, mientras que en el sistema apo se observaron correlaciones positivas de menor intensidad, con valores cercanos a cero. De manera similar, las regiones correspondientes a Ile165 con Glu86 y Glu88 mostraron correlaciones positivas de mayor intensidad en presencia de la benzamida, a diferencia del sistema apo, en el cual se identificó una distribución heterogénea de correlaciones positivas y regiones con valores cercanos a cero.
+
+Respecto a las regiones correspondientes a Gly148 y Asn152 con Leu76, se observaron diferencias en el signo y la distribución de las correlaciones, presentándose un predominio de movimientos positivamente correlacionados en el sistema con benzamida, mientras que en el sistema apo se identificaron segmentos con correlaciones negativas y cercanas a cero. Asimismo, las regiones correspondientes a Glu86 y Glu88 con Leu76 presentaron correlaciones positivas en ambos sistemas; sin embargo, en presencia de la benzamida estas mostraron una distribución más continua, mientras que en el sistema apo se observaron regiones con correlaciones de menor intensidad. Por otra parte, entre Ile165 y la región correspondiente a Gly148 y Asn152 se conservaron segmentos con correlaciones positivas en ambos sistemas, aunque con diferencias en su distribución. En conjunto, estas observaciones sugieren que la presencia de la benzamida se encuentra asociada con una mayor coordinación de los movimientos entre determinados segmentos de NS3, así como con una reorganización de las correlaciones respecto al comportamiento dinámico de la proteína en ausencia de ligando.
+
+Por su parte, el sistema correspondiente al derivado C$_{60}$(Gly)$_4$ localizado en la región alostérica (Figura~\ref{fig:DDCM}(a)) presentó un patrón de correlación más heterogéneo respecto al sistema con benzamida. Si bien se conservaron bloques de correlación positiva dentro de NS3, estos mostraron una distribución menos continua, acompañada de regiones con correlaciones negativas y valores cercanos a cero. Particularmente, las regiones correspondientes a Ile165, Gly148 y Asn152 respecto a los segmentos que contienen Leu76, Glu86 y Glu88 presentaron diferencias en la distribución de las correlaciones, tanto respecto al sistema apo como al sistema con benzamida. Mientras que en presencia de la benzamida se observó un predominio de correlaciones positivas en varias de estas regiones, el derivado C$_{60}$(Gly)$_4$ mostró una mayor heterogeneidad en la coordinación de sus movimientos. Este comportamiento sugiere que ambos ligandos podrían modificar la dinámica de la proteasa desde la región alostérica, aunque mediante patrones de reorganización diferentes. En este sentido, la disminución de determinadas correlaciones positivas o la aparición de regiones anticorrelacionadas en presencia del derivado de fullereno no implica necesariamente una ausencia de modulación dinámica, sino una modificación en la manera en que se encuentran acoplados los movimientos de los diferentes segmentos de la proteína.
+
+En cuanto a los sistemas correspondientes al acoplamiento ortostérico, se comparó el comportamiento dinámico del derivado C$_{60}$(Gly)$_4$ con el compuesto 246DA (Figura~\ref{fig:DDCM}(c) y (d), respectivamente), utilizando nuevamente el sistema apo como referencia. Para esta comparación se consideraron las regiones correspondientes a His51, Asp75, Trp83, Gly133 y Ser135, incluyendo los tres residuos que constituyen la tríada catalítica de la proteasa. A diferencia de lo observado en los sistemas alostéricos, los sistemas ortostéricos presentaron mayores similitudes cualitativas en los patrones de correlación de las regiones seleccionadas.
+
+Particularmente, las regiones correspondientes a Ser135 y Gly133 respecto a His51 presentaron correlaciones positivas de baja intensidad en ambos sistemas ortostéricos, mientras que en el sistema apo se identificaron correlaciones ligeramente negativas y valores cercanos a cero. Un comportamiento semejante se observó entre las regiones correspondientes a Ser135 y Gly133 con Asp75 y Trp83, donde la presencia de ambos ligandos se encontró asociada con una tendencia hacia correlaciones positivas de baja intensidad, en contraste con el sistema apo, que presentó principalmente correlaciones débiles y ligeramente negativas. Estas modificaciones sugieren una reorganización de los movimientos de los segmentos asociados con el sitio catalítico, particularmente de aquellos que contienen a Ser135.
+
+Por otro lado, la correlación positiva entre las regiones correspondientes a His51 y Asp75 se conservó en los tres sistemas, indicando que determinados patrones de movimiento coordinado de la proteasa se mantienen en presencia de ambos ligandos. Respecto a Trp83 e His51, se observó una distribución heterogénea de las correlaciones positivas en los sistemas asociados con C$_{60}$(Gly)$_4$ y 246DA, acompañada de segmentos con valores cercanos a cero, mientras que en el sistema apo se identificaron regiones con correlaciones positivas de mayor intensidad. En conjunto, las similitudes observadas entre ambos sistemas ortostéricos sugieren que el derivado C$_{60}$(Gly)$_4$ podría modificar la coordinación de los movimientos de los segmentos asociados con el sitio catalítico de manera semejante a la observada en presencia del compuesto 246DA. Sin embargo, la conservación de determinadas correlaciones indica que estas modificaciones no se producen de manera uniforme entre todos los residuos analizados.
+
+Finalmente, el sistema correspondiente a la conformación del derivado C$_{60}$(Gly)$_4$ obtenida mediante acoplamiento ciego (Figura~\ref{fig:DDCM}(e)) presentó modificaciones tanto en las regiones analizadas para los sistemas alostéricos como en aquellas correspondientes a los sistemas ortostéricos. A nivel general, se observó una menor extensión de los bloques de correlación positiva respecto al sistema apo, así como un predominio de regiones con correlaciones de baja intensidad y valores cercanos a cero en determinados segmentos de NS3. No obstante, algunas regiones presentaron modificaciones importantes en el signo y la intensidad de sus correlaciones.
+
+Particularmente, las regiones correspondientes a Ile165 con His51 y con Asp75/Leu76 mostraron una inversión en el signo de las correlaciones. Mientras que en el sistema apo se observaron correlaciones negativas con valores aproximados de $-0.7$ y $-0.5$, respectivamente, en presencia del derivado C$_{60}$(Gly)$_4$ estas regiones presentaron correlaciones positivas con valores aproximados de $0.5$ y $0.6$. Este comportamiento sugiere una modificación en la coordinación de los movimientos entre segmentos de NS3 correspondientes a la región alostérica y aquellos asociados con el sitio catalítico. Asimismo, entre Ile165 y las regiones correspondientes a Trp83, Glu86 y Glu88 se observó un incremento de las correlaciones positivas respecto al sistema apo, en el cual predominaron valores cercanos a cero.
+
+En contraste, las regiones correspondientes a Ile165 con Gly133 y Ser135 presentaron una disminución de las correlaciones positivas, pasando de valores aproximados de $0.4$ en el sistema apo a valores cercanos a cero en presencia del derivado de fullereno. Un comportamiento semejante se observó entre las regiones correspondientes a Gly148 y Asn152 con Gly133 y Ser135, cuyas correlaciones disminuyeron aproximadamente de $0.4$ a $0.1$. De igual manera, entre Gly148 y Asn152 con His51 se observó una disminución en la magnitud de las correlaciones negativas, pasando de valores aproximados de $-0.3$ a $-0.1$. Estas modificaciones sugieren una reducción en el grado de acoplamiento dinámico entre determinados segmentos de la proteasa.
+
+Por otra parte, las regiones correspondientes a Trp83, Glu86 y Glu88 con His51 presentaron una disminución de las correlaciones positivas, pasando de valores aproximados de $0.5$ en el sistema apo a $0.2$ en el sistema de acoplamiento ciego. Una disminución de menor magnitud se observó entre estos mismos residuos y la región correspondiente a Asp75 y Leu76, pasando de valores aproximados de $0.6$ a $0.5$. Sin embargo, la correlación positiva entre His51 y la región correspondiente a Asp75 y Leu76 se mantuvo en ambos sistemas, con valores aproximados de $0.8$, indicando que determinados patrones de movimiento coordinado se conservan a pesar de las modificaciones observadas en otras regiones de NS3. De manera similar, entre Ile165 y la región correspondiente a Gly148 y Asn152 se conservaron segmentos con correlaciones positivas, aunque con diferencias en su intensidad y distribución respecto al sistema apo.
+
+En conjunto, el análisis comparativo de las matrices DCCM presentadas en la Figura~\ref{fig:DDCM} permitió identificar que las modificaciones en los patrones de correlación dinámica asociadas con la presencia del derivado C$_{60}$(Gly)$_4$ varían en función de su modo de acoplamiento con la proteasa NS2B-NS3. En el sistema alostérico, el derivado de fullereno presentó una reorganización heterogénea de los movimientos colectivos de NS3, diferenciándose del patrón observado en presencia de la benzamida, caracterizado por una mayor extensión de determinadas regiones positivamente correlacionadas. En contraste, el sistema ortostérico presentó similitudes cualitativas con el compuesto 246DA, particularmente en las modificaciones de las correlaciones entre los segmentos que contienen los residuos asociados con el sitio catalítico. Finalmente, el sistema correspondiente al acoplamiento ciego presentó modificaciones más diversas, incluyendo inversiones en el signo de las correlaciones, disminuciones en su intensidad y la conservación de determinados patrones de movimiento.
+
+Estos resultados sugieren que el derivado C$_{60}$(Gly)$_4$ podría ejercer una modulación diferencial de la dinámica de la proteasa dependiendo de su modo de unión, modificando la coordinación de los movimientos entre segmentos asociados tanto con la región alostérica como con la ortostérica. Si bien estas modificaciones no permiten establecer por sí mismas un mecanismo de inhibición, constituyen evidencia computacional compatible con una alteración del comportamiento dinámico de la proteasa en presencia del derivado de fullereno, cuya posible relevancia funcional deberá interpretarse de manera conjunta con los demás análisis de dinámica molecular.
+
+
+%La matriz correspondiente a la proteína libre (Figura~\ref{fig:DDCM}f) constituye el punto de referencia para interpretar los cambios observados en los sistemas con ligando. En ella se distinguen regiones de correlación positiva próximas a la diagonal principal, particularmente en los intervalos de residuos 1--50, 50--100 y 150--240. Este comportamiento indica que los residuos pertenecientes a dichos segmentos presentan fluctuaciones con componentes direccionales semejantes durante la trayectoria analizada.
+
+%Asimismo, se observan regiones de anticorrelación entre segmentos separados de la secuencia, especialmente entre la región N-terminal y determinados residuos del extremo C-terminal. La presencia de estos valores negativos sugiere movimientos relativos en direcciones opuestas, lo que resulta relevante para describir el comportamiento colectivo de una proteína cuya actividad depende de la organización espacial de diferentes regiones estructurales. No obstante, la identificación de anticorrelaciones no permite establecer por sí sola un mecanismo específico de apertura y cierre, ya que para ello sería necesario analizar directamente los desplazamientos conformacionales de los dominios involucrados.
+
+%Al considerar los compuestos de referencia, se observan diferencias en la distribución e intensidad de las correlaciones respecto al estado Apo. En el sistema con el derivado de benzamida, dirigido hacia la región alostérica (Figura~\ref{fig:DDCM}b), destacan bloques de correlación positiva relativamente definidos en los segmentos 1--50, 50--100 y 150--240. Estas regiones presentan valores predominantemente positivos, mientras que entre determinados segmentos N-terminales y C-terminales se identifican bandas de anticorrelación más extensas e intensas que las observadas en la proteína libre.
+
+%Particularmente, el segmento comprendido entre los residuos 1 y 50 presenta una región de correlación positiva que indica movimientos coordinados dentro de este intervalo. Al mismo tiempo, se distinguen valores negativos respecto a residuos del segmento 150--240, lo que sugiere una relación de movimiento opuesto entre ambas regiones. Una distribución semejante se observa para el intervalo 50--100, donde las correlaciones positivas próximas a la diagonal se encuentran delimitadas por regiones de anticorrelación con otros segmentos de la estructura.
+
+%En el extremo C-terminal, la matriz del sistema con benzamida muestra un bloque amplio de correlación positiva, acompañado de bandas de anticorrelación con regiones alejadas en la secuencia. En comparación con la proteína libre, este patrón sugiere una mayor definición de determinadas relaciones de movimiento entre residuos durante la trayectoria analizada. Sin embargo, una correlación más intensa no implica necesariamente una disminución de la flexibilidad, debido a que la DCCM describe la relación direccional entre fluctuaciones y no su amplitud.
+
+%La conservación de los bloques principales de correlación, junto con las diferencias observadas en las regiones de anticorrelación, indica que la presencia de benzamida se asocia con modificaciones en el patrón de movimientos colectivos de la proteasa. Estas variaciones podrían relacionarse con la interacción del ligando en la cavidad propuesta como alostérica, aunque no constituyen por sí solas evidencia de una alteración funcional de la comunicación alostérica o de la actividad catalítica.
+
+%Por otra parte, el sistema con el compuesto 246DA, acoplado en la región ortostérica (Figura~\ref{fig:DDCM}d), presenta una distribución de correlaciones que conserva varias características del estado Apo. Se identifican bloques positivos en los segmentos 1--50, 50--100 y 150--240, así como regiones de anticorrelación entre residuos pertenecientes a diferentes segmentos de la proteína.
+
+%En el intervalo 1--50 se observa una correlación positiva definida, acompañada de bandas de anticorrelación respecto a la región C-terminal. De manera semejante, el segmento 50--100 presenta una distribución compacta de valores positivos próximos a la diagonal, mientras que las regiones externas muestran correlaciones de menor intensidad y valores negativos. Este comportamiento indica que los movimientos relativos entre diferentes segmentos se mantienen durante la simulación, aunque con variaciones en la intensidad de sus correlaciones.
+
+%El intervalo 150--240 presenta un bloque amplio de correlación positiva, con regiones de anticorrelación respecto a los segmentos N-terminales. En comparación con la proteína libre, algunas de estas bandas aparecen más definidas, lo que sugiere diferencias en la coordinación relativa de las fluctuaciones. No obstante, estas observaciones no permiten concluir que el ligando incremente la rigidez estructural o estabilice energéticamente la proteína, puesto que ambos fenómenos requieren indicadores adicionales.
+
+%En conjunto, las matrices correspondientes a los compuestos de referencia muestran que la proteasa conserva regiones reconocibles de movimiento correlacionado durante las simulaciones, aunque con diferencias en la distribución de las correlaciones entre segmentos. La benzamida presenta bandas de correlación y anticorrelación particularmente definidas, mientras que el compuesto 246DA mantiene un patrón de movimientos colectivos con características semejantes a las observadas en la proteína libre. Estas diferencias proporcionan una referencia para examinar el comportamiento dinámico del derivado C$_{60}$(Gly)$_4$ en las regiones ortostérica y alostérica.
+
+%Al analizar el sistema formado por la proteasa NS2B-NS3 y el derivado C$_{60}$(Gly)$_4$ en la región alostérica (Figura~\ref{fig:DDCM}a), se observa una distribución de correlaciones que conserva varios de los patrones identificados en la proteína libre. En particular, se distinguen regiones de correlación positiva en los intervalos 1--50, 50--100 y 150--240, así como bandas de anticorrelación entre segmentos separados de la secuencia.
+
+%En el intervalo 1--50 se mantiene un bloque de correlación positiva, acompañado de valores negativos respecto a determinados residuos del extremo C-terminal. Este comportamiento indica que las fluctuaciones dentro del segmento conservan una relación direccional semejante a la observada en el estado Apo. Asimismo, en la región 50--100 se identifica un bloque de correlación positiva próximo a la diagonal principal, aunque con variaciones locales en la intensidad y distribución de las correlaciones secundarias.
+
+%Por su parte, el segmento 150--240 presenta una región extensa de correlación positiva, mientras que las bandas de anticorrelación con otros segmentos muestran diferencias de intensidad respecto a la proteína libre. La conservación de estas características sugiere que la presencia del C$_{60}$(Gly)$_4$ en la cavidad alostérica no se acompaña de una reorganización generalizada del patrón de correlaciones durante el intervalo de simulación considerado. Sin embargo, las diferencias locales observadas indican que las relaciones de movimiento entre determinados residuos no son completamente equivalentes a las del sistema sin ligando.
+
+%La comparación con el derivado de benzamida permite identificar semejanzas y diferencias entre ambos sistemas alostéricos. En los dos casos se conservan regiones principales de correlación positiva y anticorrelación, aunque el sistema con benzamida presenta bandas de mayor definición en determinadas zonas de la matriz. Esta diferencia sugiere que ambos ligandos se asocian con patrones de movimiento colectivo parcialmente distintos, aun cuando ocupan una región de unión propuesta como semejante.
+
+%En este sentido, los resultados del acoplamiento molecular mostraron que el C$_{60}$(Gly)$_4$ presentó una puntuación menos favorable en la región alostérica que el compuesto de benzamida. La DCCM complementa esta observación al mostrar que, pese a las diferencias en las puntuaciones y en los contactos identificados, el sistema con el derivado de fullereno conserva varias características del patrón de correlaciones de la proteína libre. No obstante, esta conservación no demuestra por sí misma una unión estable ni permite establecer un mecanismo de inhibición alostérica.
+
+%En el caso del acoplamiento dirigido hacia la región ortostérica, la matriz del sistema NS2B-NS3--C$_{60}$(Gly)$_4$ (Figura~\ref{fig:DDCM}c) presenta bloques de correlación positiva bien definidos en diferentes segmentos de la proteína. Particularmente, el intervalo 1--50 muestra valores positivos próximos a la diagonal y regiones de anticorrelación respecto al extremo C-terminal, mientras que el segmento 50--100 conserva una distribución compacta de correlaciones positivas.
+
+%En la región 150--240 se observa un bloque extenso de correlación positiva, acompañado de bandas de anticorrelación con determinados segmentos N-terminales. Esta distribución mantiene semejanzas con la matriz correspondiente a la proteína libre y con la obtenida para el compuesto de referencia 246DA. La presencia de estos patrones indica que, durante la simulación del complejo ortostérico, persisten relaciones de movimiento correlacionado y anticorrelacionado entre diferentes regiones de la proteasa.
+
+%Al comparar directamente los sistemas ortostéricos, se observa que tanto el derivado C$_{60}$(Gly)$_4$ como el compuesto 246DA conservan bloques principales de correlación positiva y regiones de anticorrelación entre segmentos alejados de la secuencia. Sin embargo, existen diferencias locales en la intensidad y extensión de estas regiones, lo que indica que la presencia de cada ligando se asocia con una distribución particular de los movimientos relativos de los residuos.
+
+%Estas observaciones adquieren interés al considerar los resultados del acoplamiento molecular, donde el C$_{60}$(Gly)$_4$ presentó contactos con His51, Asp75 y Gly133, residuos relacionados con el entorno catalítico de la proteasa. La conservación de los patrones principales de correlación durante la simulación sugiere que la conformación del complejo mantiene relaciones de movimiento colectivo reconocibles respecto al estado Apo. Sin embargo, no permite determinar si los contactos identificados inicialmente persisten durante toda la trayectoria ni si afectan directamente el reconocimiento del sustrato.
+
+%Por lo tanto, aunque el acoplamiento molecular y la DCCM proporcionan información complementaria sobre el reconocimiento estructural y el comportamiento dinámico del sistema, no es posible establecer únicamente a partir de estos resultados que el C$_{60}$(Gly)$_4$ actúe como un inhibidor competitivo. Para sustentar esta interpretación sería necesario examinar la persistencia de los contactos con el sitio catalítico, las variaciones conformacionales de la cavidad y, de manera fundamental, la actividad enzimática en presencia del compuesto.
+
+%Un comportamiento diferente se observa en el sistema obtenido a partir del acoplamiento ciego del C$_{60}$(Gly)$_4$ (Figura~\ref{fig:DDCM}e). En comparación con la proteína libre y con los sistemas de acoplamiento dirigido, esta matriz presenta una disminución general de la intensidad y continuidad de diferentes regiones de correlación y anticorrelación. En particular, se distinguen áreas más extensas con valores próximos a cero, así como bloques de correlación positiva menos definidos.
+
+%En el intervalo 1--50, las correlaciones positivas aparecen atenuadas respecto al estado Apo, mientras que las bandas de anticorrelación con el extremo C-terminal presentan menor continuidad. Una tendencia semejante se observa en la región 50--100, donde los valores positivos se distribuyen en zonas más fragmentadas y se identifican regiones de correlación reducida entre residuos.
+
+%Por otra parte, el segmento 100--150 muestra correlaciones positivas localizadas principalmente en las proximidades de la diagonal, acompañadas de áreas con valores cercanos a cero. En la región 150--240 se conservan correlaciones locales, aunque las bandas que relacionan este segmento con otras regiones de la proteína presentan una menor definición respecto a las matrices de los sistemas dirigidos.
+
+%La distribución observada indica que, durante la trayectoria del sistema procedente del acoplamiento ciego, las fluctuaciones de diferentes segmentos de la proteína presentan una menor correlación lineal que en los demás sistemas analizados. Este comportamiento puede interpretarse como una modificación del patrón de movimientos colectivos asociada con la conformación inicial de unión considerada. Sin embargo, los valores próximos a cero no demuestran que los residuos se desplacen de manera completamente independiente ni permiten afirmar que se haya interrumpido una vía específica de comunicación alostérica.
+
+%Resulta interesante que el sistema obtenido mediante acoplamiento ciego presentara la puntuación más negativa para el C$_{60}$(Gly)$_4$, de $-8.60$ kcal/mol, mientras que su matriz DCCM mostró las diferencias más evidentes respecto al patrón de correlaciones de la proteína libre. Esta observación pone de manifiesto que una puntuación favorable de acoplamiento no implica necesariamente la conservación de las relaciones de movimiento colectivo de la proteína durante una simulación posterior.
+
+%Asimismo, las diferencias entre el acoplamiento ciego y los acoplamientos dirigidos sugieren que la orientación inicial del ligando y su entorno de interacción pueden influir en el comportamiento dinámico del sistema. No obstante, para atribuir estas variaciones exclusivamente a la localización del ligando sería necesario comprobar la estabilidad de cada pose durante la trayectoria y considerar posibles diferencias en el muestreo conformacional.
+
+%La comparación global de las matrices permite distinguir dos comportamientos principales. Por una parte, los sistemas correspondientes a los compuestos de referencia y a los acoplamientos dirigidos del C$_{60}$(Gly)$_4$ conservan regiones de correlación positiva y anticorrelación semejantes a las identificadas en la proteína libre, aunque con diferencias locales en su intensidad y distribución. Por otra parte, el sistema procedente del acoplamiento ciego presenta una reducción más evidente de la continuidad de estos patrones, particularmente en las correlaciones entre segmentos alejados de la secuencia.
+
+%Estas diferencias sugieren que el comportamiento dinámico de la proteasa depende, al menos parcialmente, de las condiciones estructurales de cada complejo. En el caso del C$_{60}$(Gly)$_4$, las matrices correspondientes a las regiones ortostérica y alostérica muestran una conservación relativa de los patrones principales de correlación, mientras que la conformación obtenida mediante acoplamiento ciego se asocia con una redistribución más amplia de las relaciones de movimiento entre residuos.
+
+%No obstante, es importante distinguir entre correlación dinámica, estabilidad estructural y actividad inhibitoria. La DCCM permite describir cómo se relacionan las fluctuaciones de diferentes residuos, pero no cuantifica directamente la rigidez de los dominios, la estabilidad termodinámica del complejo ni la eficiencia de la inhibición enzimática. Por ello, las diferencias observadas deben interpretarse conjuntamente con parámetros como la desviación cuadrática media, las fluctuaciones por residuo, los contactos proteína--ligando y la evolución conformacional de la cavidad de unión.
+
+%En conjunto, el análisis de correlación cruzada dinámica muestra que el derivado C$_{60}$(Gly)$_4$ se asocia con patrones de movimiento colectivo diferentes según la conformación de unión evaluada. Los sistemas dirigidos hacia las regiones ortostérica y alostérica conservan características generales de la matriz de la proteína libre, mientras que el sistema obtenido mediante acoplamiento ciego presenta una disminución más pronunciada de las correlaciones entre diferentes segmentos. Estos resultados complementan el análisis de acoplamiento molecular y permiten identificar diferencias en la respuesta dinámica de la proteasa ante las distintas configuraciones del derivado de fullereno.
+
+%Sin embargo, la conservación o modificación de los patrones de correlación no constituye evidencia suficiente para confirmar un mecanismo de inhibición ortostérica o alostérica. En consecuencia, los resultados obtenidos deben considerarse como una aproximación computacional al comportamiento dinámico de los complejos, que proporciona elementos para orientar análisis estructurales adicionales y futuras evaluaciones experimentales de la actividad inhibitoria del C$_{60}$(Gly)$_4$ frente a la proteasa NS2B-NS3.
+
+\section{Análisis de componentes principales y paisajes de energía libre}
+\label{sec:pca_fel}
+
+\subsection{PCA en una base común}
+
+Con la finalidad de examinar los movimientos colectivos de mayor contribución a las fluctuaciones estructurales, se realizó un análisis de componentes principales en un espacio conformacional común para los seis sistemas. Este procedimiento permite proyectar las configuraciones obtenidas durante las simulaciones sobre los componentes principales PC1 y PC2, que representan combinaciones de movimientos atómicos asociadas con las mayores variaciones estructurales del conjunto analizado.
+
+La Figura~\ref{fig:pca-comun} muestra la distribución de las conformaciones de cada sistema en el plano PC1--PC2, utilizando una escala de color para representar su evolución temporal. De esta manera, es posible examinar tanto la extensión del espacio conformacional explorado como la distribución de las configuraciones a lo largo de los 100 ns de simulación.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.80\textwidth]{imagenes/Resu/pca-common.pdf}
+    \caption{Proyección de las trayectorias de dinámica molecular sobre las dos primeras componentes principales de una base común de PCA durante 100~ns de simulación. \textbf{a)} C$_{60}$(Gly)$_4$ en la región alostérica; \textbf{b)} derivado de benzamida en la región alostérica; \textbf{c)} C$_{60}$(Gly)$_4$ en la región ortostérica; \textbf{d)} compuesto 246DA en la región ortostérica; \textbf{e)} C$_{60}$(Gly)$_4$ en la conformación obtenida mediante acoplamiento ciego; y \textbf{f)} proteína libre (\textit{apo}). La escala de color indica el tiempo de simulación.}
+    \label{fig:pca-comun}
+\end{figure}
+
+El análisis de componentes principales permite examinar cómo se distribuyen las conformaciones de NS2B--NS3 a lo largo de los movimientos colectivos durante los 100~ns de simulación para los seis sistemas evaluados (Figura~\ref{fig:pca-comun}, paneles a--f). Para ello, las seis trayectorias se proyectaron sobre una base común (PCA Common), calculada utilizando 247 átomos C$\alpha$ y un procedimiento de alineamiento compartido; por lo tanto, las diferencias de posición y dispersión entre los paneles corresponden a distribuciones expresadas en un mismo espacio de proyección. En esta representación, el eje $X$ corresponde al primer componente principal ($PC1$), el cual describe el modo colectivo de movimiento de mayor amplitud estructural (como transiciones globales de apertura o cierre), mientras que el eje $Y$ representa el segundo componente principal ($PC2$), que captura el segundo modo de movimiento colectivo ortogonal e independiente a $PC1$. Finalmente, la escala cromática indica la evolución temporal de la trayectoria, transitando desde el tiempo inicial (0~ns, morado/azul) hasta el tiempo final (100~ns, amarillo).
+
+Para C$_{60}$(Gly)$_4$ en la región alostérica (panel~a), se observa una amplia dispersión conformacional: las configuraciones iniciales se localizan principalmente hacia valores positivos de $PC1$ ($\approx 60\text{ \AA}$), mientras que las posteriores se distribuyen hacia valores menores y regiones cercanas a $PC2 \approx 30\text{ \AA}$ en los tiempos finales de simulación, presentando un solapamiento parcial entre diferentes tiempos. Aunque el sistema muestra cierta estabilidad al final de la trayectoria, la presencia del compuesto promueve un comportamiento dinámico y fluctuante. En contraste, el sistema alostérico con benzamida (panel~b) exhibe una transición conformacional altamente direccionada en forma de arco, la cual inicia en $PC1 \approx 50\text{ \AA}$ y evoluciona de manera continua hasta alcanzar valores de $PC2 \approx 40\text{ \AA}$; esta trayectoria sugiere que, si bien la estructura mantiene un comportamiento dinámico, transita hacia un estado final bien definido y estable.
+
+
+Por su parte, en la región ortostérica (panel~c), el mismo derivado C$_{60}$(Gly)$_4$ presenta una dispersión particularmente amplia sobre $PC2$ y una variación conformacional sustancial en ambos componentes, alcanzando valores inusualmente elevados ($\approx 40\text{ a }80\text{ \AA}$) entre los 50 y 100~ns. Esto indica que el ligando acoplado al sitio ortostérico induce perturbaciones estructurales severas y modos de movimiento no explorados por los demás sistemas. En contraste, el ligando ortostérico 246DA (panel~d) evoluciona progresivamente desde valores positivos de $PC1$ hacia regiones de $PC1$ negativo y $PC2$ entre $-20$ y $-40\text{ \AA}$, evidenciando una dinámica estructural coordinada y con menor amplitud de fluctuación. Estas diferencias muestran que los sistemas muestrean distribuciones distintas de los movimientos representados.
+
+Por su parte, el sistema obtenido mediante acoplamiento ciego (panel~e) presenta la distribución visualmente más concentrada del conjunto, manteniéndose confinado en una región acotada del espacio ($PC1 \approx 0\text{ \AA}$, $PC2 \approx 0\text{ \AA}$) durante los 100~ns, con un mayor solapamiento temporal y una marcada reducción de flexibilidad y la incapacidad de explorar el espacio conformacional. 
+
+Este resultado describe una exploración más limitada en $PC1$ y $PC2$ durante la trayectoria analizada. 
+La proteína libre (Figura~\ref{fig:pca-comun}, panel~f, NS2B--NS3 en estado apo) presenta una distribución extendida con una separación apreciable entre las regiones ocupadas al inicio y al final de la trayectoria, desplegando una transición amplia e intrínseca desde $PC1 \approx 50\text{ \AA}$ hasta $PC1 \approx -40\text{ \AA}$, acompañada de variaciones moderadas en $PC2$. Esta progresión de colores representa el patrón de movilidad natural del sistema en ausencia de ligandos. Por su parte, el sistema con benzamida en la región alostérica (panel~b) muestra una evolución temporal semejante en términos generales, pero ubicada en una región diferente del espacio de proyección: exhibe una transición conformacional direccionada en forma de arco que inicia en $PC1 \approx 50\text{ \AA}$ y evoluciona de manera continua hasta alcanzar valores de $PC2 \approx 40\text{ \AA}$, lo que sugiere que transita hacia un estado final bien definido y estable. En ambos casos, la trayectoria explora sucesivamente distintas zonas del plano, en lugar de permanecer concentrada en una misma región durante toda la simulación.
+
+Estas diferencias complementan los paisajes de energía libre (FEL), construidos sobre los mismos ejes. Mientras que la proyección coloreada permite reconocer la evolución temporal de las configuraciones, el FEL describe su distribución relativa de población después del procesamiento aplicado. La interpretación conjunta permite distinguir entre regiones exploradas en diferentes momentos y zonas de mayor ocupación, sin asumir que la concentración de puntos o la presencia de mínimos relativos demuestren por sí solas convergencia o estabilidad termodinámica.
+
+En conjunto, la comparación frente a la proteína libre (panel~f) evidencia que tanto la estructura química del ligando como su sitio de unión modifican de manera distinta la dinámica conformacional de NS2B--NS3. En las regiones donde se unen los inhibidores reportados en la literatura, los compuestos de referencia mantienen transiciones ordenadas: la benzamida en el sitio alostérico (panel~b) conserva una trayectoria en forma de arco similar al estado apo pero desplazada hacia valores mayores de $PC2$ ($\approx 40\text{ \AA}$), mientras que 246DA en el sitio ortostérico (panel~d) dirige al sistema de forma progresiva hacia una región acotada en valores negativos de ambos componentes. En contraste, al ubicar C$_{60}$(Gly)$_4$ en esas mismas cavidades se altera notablemente el comportamiento dinámico de la enzima, generando una mayor dispersión fluctuante en el sitio alostérico (panel~a) y desplazamientos amplios hacia valores elevados de $PC2$ ($\approx 40\text{ a }80\text{ \AA}$) no explorados por la proteína libre en el sitio ortostérico (panel~c). Por el contrario, en la conformación obtenida mediante acoplamiento ciego (panel~e), C$_{60}$(Gly)$_4$ restringe el desplazamiento a lo largo de $PC1$ y mantiene al complejo confinado cerca de su región inicial ($PC1 \approx 40\text{ a }70\text{ \AA}$), lo que indica que en este sitio el fullereno limita la transición conformacional natural observada en el estado libre.
+
+
+
+
+\subsection{Paisajes de energía libre (FEL)}
+
+Con el propósito de profundizar en la redistribución conformacional observada en las proyecciones del espacio común y cuantificar las regiones de mayor estabilidad relativa, se construyeron los paisajes de energía libre (FEL, por sus siglas en inglés) a partir de la densidad de probabilidad de las configuraciones proyectadas sobre el plano PC1--PC2 para cada sistema. Mientras que la representación temporal del PCA común ilustra la trayectoria evolutiva de las conformaciones a lo largo de los $100\text{ ns}$ de simulación, el análisis FEL integra dicha distribución muestral para identificar los pozos o mínimos de energía libre relativa, los cuales corresponden a los estados conformacionales más poblados y termodinámicamente favorecidos. La Figura~\ref{fig:pca-fel} muestra las superficies de energía libre relativa (expresadas en $\text{kJ/mol}$, con las coordenadas proyectadas en $\text{nm}$) para los seis sistemas analizados. Dado que cada paisaje se calcula tomando como referencia el mínimo global de su propia distribución muestral, este análisis permite comparar la topología, extensión y localización de los subestados conformacionales favorecidos por la proteína libre y sus distintos complejos dentro del mismo espacio colectivo.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.90\textwidth]{imagenes/Resu/pca_fel.pdf}
+    \caption{\textbf{Paisaje de energía libre (FEL) en el espacio conformacional.} 
+\textbf{a)} sitio alostérico con el ligando C$_{60}$(Gly)$_{4}$; 
+\textbf{b)} sitio alostérico con el ligando de benzamida; 
+\textbf{c)} sitio ortostérico con el ligando C$_{60}$(Gly)$_{4}$; 
+\textbf{d)} sitio ortostérico con el ligando 246DA; 
+\textbf{e)} acoplamiento ciego;
+\textbf{f)} proteasa NS2B-NS3 libre (estado \textit{apo}), simulada a partir de la conformación abierta.}
+   
+    \label{fig:pca-fel}
+\end{figure} 
+
+Los paisajes de energía libre de la proteasa NS2B--NS3 (Figura~\ref{fig:pca-fel}) revelan diferencias sustanciales en la topología, amplitud y localización de las regiones muestreadas por cada sistema. Al contrastar estas superficies con la evolución temporal del PCA común (Figura~\ref{fig:pca-comun}), es posible distinguir qué mínimos corresponden a estados transitorios iniciales y cuáles representan conformaciones estabilizadas hacia el final de la trayectoria.
+
+La proteína libre (Figura~\ref{fig:pca-fel}, panel~f) exhibe un paisaje extendido en forma de arco o herradura, con tres zonas principales de baja energía relativa ubicadas en el extremo izquierdo ($\mathrm{PC1} \approx -4\ \mathrm{nm}$, $\mathrm{PC2} \approx 1\ \mathrm{nm}$), la región central inferior ($\mathrm{PC1} \approx -1\ \mathrm{nm}$, $\mathrm{PC2} \approx -3\ \mathrm{nm}$) y el sector derecho ($\mathrm{PC1} \approx 6\ \mathrm{nm}$, $\mathrm{PC2} \approx 1\ \mathrm{nm}$). Al correlacionar este perfil con la evolución temporal (Figura~\ref{fig:pca-comun}f), se observa que el mínimo derecho corresponde a las conformaciones iniciales ($0\text{--}20\ \mathrm{ns}$), mientras que el sistema transita por la cuenca inferior ($40\text{--}60\ \mathrm{ns}$) hasta estabilizarse en el pozo izquierdo durante los últimos $40\ \mathrm{ns}$. Este paisaje establece la referencia del comportamiento conformacional intrínseco de la proteina en ausencia de ligandos.
+
+En el complejo con $\mathrm{C}_{60}\mathrm{(Gly)}_4$ unido en la región alostérica (panel~a), la distribución conserva una amplitud considerable sobre ambos componentes, pero pierde la geometría de arco de la proteína libre y concentra sus mínimos de energía en la región central e inferior ($\mathrm{PC1} \approx 0\ \mathrm{nm}$, $\mathrm{PC2} \approx -2\ \mathrm{nm}$). De acuerdo con su proyección temporal (Figura~\ref{fig:pca-comun}a), tras abandonar rápidamente la región derecha inicial, el sistema permanece confinado en esta cuenca central durante la mayor parte de la simulación ($20\text{--}80\ \mathrm{ns}$), presentando solo una ligera dispersión hacia valores negativos de PC1 en los últimos nanosegundos.
+
+Por el contrario, el complejo con benzamida en la misma región alostérica (panel~b) mantiene una topología curvada análoga a la de la proteína libre, pero desplaza drásticamente su población hacia un mínimo estrecho y profundo en el extremo superior izquierdo ($\mathrm{PC1} \approx -5\ \mathrm{nm}$, $\mathrm{PC2} \approx 3\text{ a }4\ \mathrm{nm}$). La trayectoria temporal (Figura~\ref{fig:pca-comun}b) confirma que, una vez superada la transición inicial desde valores positivos de PC1, el complejo queda altamente restringido en dicha cuenca durante la segunda mitad de la simulación ($50\text{--}100\ \mathrm{ns}$). Esto demuestra que la unión de distintos ligandos en un mismo sitio alostérico induce respuestas conformacionales colectivas.
+
+Al evaluar los sistemas en el sitio ortostérico, el complejo con $\mathrm{C}_{60}\mathrm{(Gly)}_4$ (panel~c) muestra un desplazamiento marcado hacia valores positivos de PC2 ($\mathrm{PC2} \approx 2\text{ a }8\ \mathrm{nm}$), presentando un paisaje amplio con varios mínimos distribuidos entre el sector izquierdo y central. En contraste con su contraparte alostérica (panel~a), el derivado de fulereno en el sitio activo explora subestados conformacionales distintos a lo largo del tiempo (Figura~\ref{fig:pca-comun}c), estabilizándose finalmente en la cuenca izquierda ($\mathrm{PC1} \approx -3\ \mathrm{nm}$, $\mathrm{PC2} \approx 3\text{ a }6\ \mathrm{nm}$) hacia el cierre de la trayectoria.
+
+Por su parte, el complejo ortostérico con 246DA (panel~d) presenta una superficie asimétrica con una extensión hacia valores positivos de PC1 (correspondiente a los primeros $20\ \mathrm{ns}$ de simulación (Figura~\ref{fig:pca-comun}d)), pero concentra sus regiones de menor energía relativa en una cuenca bien delimitada en el cuadrante inferior izquierdo ($\mathrm{PC1} \approx -5\text{ a }-2\ \mathrm{nm}$, $\mathrm{PC2} \approx -4\text{ a }-1\ \mathrm{nm}$). En comparación con $\mathrm{C}_{60}\mathrm{(Gly)}_4$ en el mismo sitio, 246DA restringe la dispersión sobre PC2 y favorece un conjunto conformacional mucho más localizado.
+
+Finalmente, el complejo obtenido mediante acoplamiento ciego (panel~e) exhibe el paisaje más compacto de todos los sistemas evaluados, confinando su población casi exclusivamente en un intervalo positivo y estrecho de PC1 ($\mathrm{PC1} \approx 4\text{ a }7\ \mathrm{nm}$, $\mathrm{PC2} \approx -1\text{ a }2\ \mathrm{nm}$). Como se aprecia en la Figura~\ref{fig:pca-comun}e, el sistema permanece retenido en esta región durante prácticamente los $100\ \mathrm{ns}$ de simulación, sin experimentar transiciones hacia valores negativos de PC1.
+
+En conjunto, la comparación de los seis paisajes demuestra que la redistribución de los mínimos de energía libre depende tanto del sitio de unión como de la naturaleza química del ligando. Mientras que la proteína libre y el sistema alostérico con benzamida conservan trayectorias arqueadas con distinta localización de sus mínimos, $\mathrm{C}_{60}\mathrm{(Gly)}_4$ modula el espacio conformacional de manera dependiente del bolsillo ocupado, y los sistemas con 246DA y de acoplamiento ciego promueven un confinamiento conformacional más estricta. Cabe señalar que, dado que cada superficie establece su propia referencia energética y promedia el muestreo temporal, estos mínimos describen la ocupación relativa en el plano PC1--PC2. 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+%_____________-------------------------------------------------------------------------------------------
+%Los paisajes de energía libre de la proteasa NS2B--NS3 mostrados en la Figura~\ref{fig:pca-fel} presentan diferencias en la extensión y localización de las regiones muestreadas, así como en la distribución de las zonas de menor energía relativa. Estas últimas corresponden a regiones de mayor densidad conformacional estimada dentro de cada sistema. Su organización permite comparar cómo se distribuyen las conformaciones en el espacio PC1--PC2, considerando que cada paisaje establece su propia referencia energética y que, por tanto, la profundidad de sus mínimos no representa una comparación de energía libre absoluta entre sistemas.
+%
+%La proteína libre (Figura~\ref{fig:pca-fel}, panel~f) presenta una distribución curvada y extendida, con regiones de baja energía relativa en el sector izquierdo, en la porción inferior y hacia el extremo derecho. Esta disposición muestra que las conformaciones muestreadas se distribuyen entre varios sectores favorecidos del espacio proyectado. El paisaje proporciona así una referencia para examinar las diferencias observadas en los sistemas con ligando, sin que la posición de sus mínimos permita asignar directamente estados abiertos, cerrados, activos o inactivos.
+%
+%En el sistema con C$_{60}$(Gly)$_4$ en la región alostérica (panel~a), la distribución se extiende sobre valores negativos y positivos de ambas componentes, pero las zonas de menor energía relativa se concentran principalmente en la región central e inferior del paisaje. Respecto a la proteína libre, se observa una organización menos marcada en forma de arco y una agrupación de las regiones más favorecidas hacia el centro de la superficie. Las extensiones laterales y superiores presentan, en general, energías relativas mayores, lo que indica una menor densidad estimada que en la región central. De este modo, la amplitud del espacio muestreado coexiste con una preferencia poblacional por un sector más delimitado.
+%
+%El complejo con benzamida en la región alostérica (panel~b) muestra un comportamiento diferente al del derivado de fulereno en esa misma región. Su paisaje conserva una forma curvada, semejante en términos generales a la de la proteína libre, pero concentra los mínimos más destacados en el extremo izquierdo, particularmente en la porción superior. En cambio, la extensión hacia valores positivos de PC1 presenta regiones menos favorecidas en términos relativos. La comparación entre ambos sistemas alostéricos muestra, por tanto, diferencias tanto en la geometría de la distribución como en la localización de las zonas de mayor población. La presencia de los ligandos en una misma región propuesta de unión no se acompaña de paisajes equivalentes.
+%
+%Para C$_{60}$(Gly)$_4$ en la región ortostérica (panel~c), se observa una distribución especialmente extendida a lo largo de PC2, con varias zonas de baja energía repartidas principalmente entre los sectores izquierdo y central. Frente al sistema alostérico con el mismo derivado, cuyas regiones más favorecidas se agrupan en la parte central e inferior, el sistema ortostérico presenta una organización más distribuida de estas zonas. Esta diferencia es compatible con un muestreo conformacional distinto entre las dos condiciones de acoplamiento, aunque la dispersión del paisaje no constituye por sí sola una medida de entropía ni demuestra una pérdida de estabilidad estructural.
+%
+%El sistema con 246DA en la región ortostérica (panel~d) presenta una superficie asimétrica, con regiones de baja energía localizadas principalmente hacia valores negativos de PC1 y una prolongación hacia el sector derecho. En comparación con el derivado de fulereno en la región ortostérica, muestra una menor extensión sobre PC2 y una concentración más marcada de sus mínimos hacia el lado izquierdo. Así, mientras C$_{60}$(Gly)$_4$ presenta varias zonas favorecidas distribuidas sobre una superficie amplia, 246DA muestra una preferencia poblacional más localizada dentro del espacio representado. Esta diferencia describe la organización de las conformaciones muestreadas y no establece una superioridad de uno de los compuestos como inhibidor.
+%
+%El sistema obtenido mediante acoplamiento ciego (panel~e) se distingue por concentrar su región principal en un intervalo positivo y relativamente reducido de PC1. Dentro de esta región, las zonas de menor energía se agrupan hacia la parte central e inferior derecha, mientras que las pequeñas regiones aisladas presentan energías relativas mayores. En comparación con los sistemas alostérico y ortostérico de C$_{60}$(Gly)$_4$, este paisaje muestra una ocupación más localizada del espacio proyectado. La diferencia es particularmente clara frente al sistema ortostérico, cuya distribución se extiende ampliamente sobre PC2. No obstante, la concentración observada no implica que el sistema permanezca en una única conformación ni permite descartar movimientos relevantes en otras componentes.
+%
+%La comparación de los seis paisajes muestra que las diferencias no se limitan a la amplitud de las superficies, sino que también involucran la localización y distribución de sus regiones más pobladas. La proteína libre y el sistema con benzamida presentan superficies curvadas, aunque con distinta organización de sus mínimos; los sistemas con C$_{60}$(Gly)$_4$ en las regiones alostérica y ortostérica muestran distribuciones amplias con preferencias poblacionales diferentes; y los sistemas con 246DA y de acoplamiento ciego concentran sus zonas favorecidas en sectores más delimitados. Estas observaciones complementan el PCA al describir la ocupación relativa del espacio conformacional, pero requieren relacionarse con estructuras representativas para identificar los movimientos asociados. Asimismo, la presencia de varias regiones de baja energía no demuestra por sí sola estados metaestables, barreras cinéticas o convergencia del muestreo.
+
+\section{Dinámica molecular}
+\label{sec:analisis_conformacional}
+
+Con el propósito de evaluar el comportamiento estructural de la proteasa NS2B-NS3 durante las simulaciones de dinámica molecular, se analizaron la desviación cuadrática media (RMSD), la fluctuación cuadrática media (RMSF), el área superficial accesible al solvente (SASA) y el radio de giro. Estos parámetros permiten examinar los cambios estructurales globales, la movilidad local, la exposición al solvente y la compactación de los sistemas durante los 100 ns de simulación.
+
+Inicialmente, se calculó el RMSD de los átomos C$\alpha$ para la proteína libre y los cinco sistemas proteína--ligando. Este parámetro permite cuantificar las diferencias estructurales respecto a una conformación de referencia a lo largo de la trayectoria, por lo que resulta útil para identificar periodos de ajuste conformacional, cambios sostenidos en la estructura y posibles intervalos de comportamiento. Los resultados se presentan en la Figura~\ref{fig:RMSD}.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.7\textwidth]{imagenes/Resu/rmsd_ca.pdf}
+    \caption{Evolución temporal de la desviación cuadrática media (RMSD) de los átomos C$\alpha$ de la proteasa NS2B-NS3 en estado libre (\textit{Apo}) y en los sistemas con el derivado C$_{60}$(Gly)$_4$ y los compuestos de referencia, durante 100 ns de simulación.}
+    \label{fig:RMSD}
+\end{figure}
+
+Durante los primeros 10--15 ns, los sistemas presentaron incrementos en sus valores de RMSD, compatibles con un periodo inicial de ajuste estructural respecto a las conformaciones utilizadas al comienzo de las simulaciones.
+
+La proteína libre presentó valores de RMSD predominantemente comprendidos entre 0.35 y 0.45 nm durante aproximadamente los primeros 50 ns, seguidos de un incremento gradual hasta alcanzar valores cercanos a 0.60 nm hacia la parte final de la simulación. Este comportamiento indica que la estructura experimentó cambios respecto a su conformación inicial y continuó explorando configuraciones diferentes durante la trayectoria. Considerando que la estructura de partida corresponde a una conformación abierta de la proteasa NS2B-NS3, estas variaciones podrían estar relacionadas con la movilidad de regiones flexibles del sistema, incluido el cofactor NS2B. 
+
+Los sistemas con los compuestos de referencia también mostraron incrementos iniciales del RMSD, seguidos de fluctuaciones en intervalos relativamente delimitados. En el caso del derivado de benzamida, acoplado en la región alostérica, se observaron valores que oscilaron principalmente entre 0.60 y 0.75 nm durante la segunda mitad de la simulación. Por su parte, el compuesto 246DA, ubicado en la región ortostérica, presentó un comportamiento semejante, aunque con diferencias en la amplitud y distribución temporal de sus fluctuaciones.
+
+La presencia de valores superiores a los registrados inicialmente para la proteína libre indica que ambos sistemas experimentaron cambios estructurales respecto a sus respectivas conformaciones de referencia. 
+
+En cuanto al derivado C$_{60}$(Gly)$_4$, el sistema correspondiente al acoplamiento dirigido hacia la región alostérica presentó un comportamiento particular. Después del incremento inicial, el RMSD mostró una disminución entre aproximadamente 20 y 50 ns, alcanzando valores cercanos a 0.35 nm, seguida de un nuevo incremento hacia valores próximos a 0.60 nm. Esta evolución indica que el sistema atravesó diferentes periodos de ajuste conformacional durante la simulación, sin mantener una desviación constante respecto a la estructura de referencia.
+
+El sistema correspondiente al acoplamiento ciego del C$_{60}$(Gly)$_4$ mostró un incremento relativamente rápido durante los primeros 15 ns, seguido de fluctuaciones principalmente alrededor de 0.55--0.60 nm. En comparación con los demás sistemas, este perfil presentó variaciones relativamente acotadas durante una parte importante de la trayectoria. 
+
+Por otra parte, el sistema con C$_{60}$(Gly)$_4$ en la región ortostérica alcanzó algunos de los valores más elevados, aproximadamente entre 0.75 y 0.85 nm durante la etapa final de la simulación. Este comportamiento indica una mayor diferencia estructural respecto a su conformación inicial en comparación con los valores observados para otros sistemas. Dado que el derivado presenta un núcleo de fullereno voluminoso y varios sustituyentes polares, resulta pertinente considerar que su presencia en el entorno catalítico podría estar asociada con ajustes conformacionales de la proteína. 
+
+En conjunto, los perfiles de RMSD muestran que los seis sistemas experimentaron cambios estructurales durante los 100 ns de simulación, con diferencias en la magnitud y evolución temporal de sus desviaciones. Mientras que los sistemas correspondientes al acoplamiento ciego y al derivado alostérico presentaron periodos de fluctuación relativamente delimitados, el sistema ortostérico con C$_{60}$(Gly)$_4$ alcanzó desviaciones más elevadas respecto a su estructura inicial. Estas observaciones permiten identificar comportamientos conformacionales diferenciados, cuya interpretación puede complementarse mediante el análisis de componentes principales.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.7\textwidth]{imagenes/Resu/rmsf_ca.pdf}
+    \caption{Raíz de la fluctuación cuadrática media (RMSF) de los átomos C$\alpha$, representada por índice de residuo, para NS2B--NS3 libre (\textit{apo}) y los sistemas con ligando durante 100~ns de simulación.}
+    \label{fig:RMSF}
+\end{figure}
+
+Para examinar la distribución local de la movilidad, se analizaron las fluctuaciones de los átomos C$\alpha$ mediante RMSF (Figura~\ref{fig:RMSF}). Los perfiles muestran que las fluctuaciones no se distribuyen uniformemente a lo largo de la secuencia. Alrededor del índice 40, el sistema con C$_{60}$(Gly)$_4$ en la región ortostérica presenta un máximo próximo a 1.0~nm, superior al observado en los demás sistemas. Asimismo, alrededor de los índices 60--70 se observa un incremento pronunciado en las fluctuaciones de todos los sistemas, región que corresponde al extremo C-terminal del cofactor NS2B. La elevada movilidad de este segmento puede estar relacionada con su flexibilidad conformacional y  característica de las regiones terminales.
+
+Posteriormente, se representan los residuos correspondientes a la proteasa NS3, cuyas fluctuaciones son considerablemente menores en buena parte del intervalo comprendido entre los índices 70 y 220. No obstante, se observan incrementos locales en la movilidad de la proteína libre (Apo), particularmente alrededor de los índices 150 y 180--190, alcanzando en esta última región valores cercanos a 0.5~nm, mientras que los sistemas en presencia de ligando presentan, en general, fluctuaciones inferiores.
+
+Hacia el extremo C-terminal de la proteasa NS3 se observa nuevamente un incremento pronunciado de las fluctuaciones, alcanzando valores próximos a 1.5~nm en varios de los sistemas. Sin embargo, resulta interesante observar que el sistema con C$_{60}$(Gly)$_4$ obtenido mediante acoplamiento ciego presenta fluctuaciones de menor amplitud, cercanas a 0.5--0.6~nm en esta región. Este comportamiento también se aprecia a lo largo de buena parte de la secuencia de NS3, desde la región posterior al extremo C-terminal del cofactor NS2B hasta el término de la cadena de la proteasa.
+
+La menor movilidad observada en el sistema obtenido mediante acoplamiento ciego sugiere que la presencia y disposición espacial del C$_{60}$(Gly)$_4$ podría favorecer una mayor restricción de los movimientos locales de la proteína, posiblemente como consecuencia de las interacciones establecidas entre el ligando y los residuos circundantes.
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.7\textwidth]{imagenes/Resu/SASA.pdf}
+    \caption{Evolución temporal del área de superficie accesible al solvente (SASA) de la proteína NS2B--NS3, expresada en nm$^2$, para el sistema libre y los sistemas con ligando durante 100~ns de simulación.}
+    \label{fig:sasa}
+\end{figure}
+
+El área de superficie accesible al solvente aporta una descripción complementaria de la exposición de la proteína al entorno acuoso (Figura~\ref{fig:sasa}). La forma libre presenta, durante buena parte de la trayectoria, valores superiores a los de los sistemas con ligando, aunque existe un comportamiento similar entre los perfiles. Su evolución también muestra variaciones temporales, con un incremento hacia el final de la simulación, por lo que no se observa una exposición constante durante todo el intervalo.
+
+El sistema obtenido mediante acoplamiento ciego ocupa generalmente la zona inferior de la gráfica, mientras que los sistemas alostéricos con C$_{60}$(Gly)$_4$ y benzamida presentan valores relativamente bajos o intermedios. Los complejos ortostéricos muestran una mayor proximidad al perfil de la proteína libre en distintos periodos, particularmente durante la primera parte de la trayectoria. Estas diferencias describen cambios en la superficie accesible al solvente.
+
+La menor SASA observada en algunos complejos es compatible con una reducción de la exposición al solvente de la selección proteica analizada. No obstante, esta medida no distingue por sí sola entre cambios de geometría, reorganizaciones locales y apantallamiento por el ligando. Por ello, su interpretación se complementa con el radio de giro, que describe otra propiedad de la organización espacial de la proteína.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.7\textwidth]{imagenes/Resu/radio_giro.pdf}
+    \caption{Evolución temporal del radio de giro ($R_g$) de la proteína NS2B--NS3 en estado libre y en los sistemas con ligando durante 100~ns de simulación.}
+    \label{fig:RG}
+\end{figure}
+
+El radio de giro muestra diferencias en la extensión espacial de la proteína entre los sistemas analizados (Figura~\ref{fig:RG}). En la forma libre, el perfil desciende inicialmente desde valores próximos a 2.0~nm hacia aproximadamente 1.9~nm, seguido de una recuperación y de fluctuaciones posteriores. Cerca del final se observa un nuevo incremento hacia 2.1~nm. Esta evolución indica variaciones de la compacidad global durante la trayectoria, sin identificar por sí misma una transición entre estados funcionales.
+
+Los sistemas ortostéricos con C$_{60}$(Gly)$_4$ y 246DA presentan valores próximos a 2.0~nm durante buena parte del intervalo, con fluctuaciones de menor amplitud que el incremento tardío observado para el derivado de fullereno en la región alostérica. El complejo con benzamida también conserva un intervalo relativamente estrecho. La similitud entre estos valores indica una extensión espacial comparable, aunque estructuras distintas pueden presentar radios de giro semejantes.
+
+El sistema alostérico con C$_{60}$(Gly)$_4$ muestra un aumento más marcado después de aproximadamente 80~ns, alcanzando valores cercanos a 2.2~nm. Este cambio es compatible con una mayor extensión espacial de la proteína respecto a los periodos anteriores. Su atribución a una apertura específica o a un desdoblamiento parcial requeriría examinar la dinámica y comportamiento visual. 
+
+Por su parte, el sistema obtenido mediante acoplamiento ciego mantiene, después del ajuste inicial, valores próximos a 1.85--1.90~nm. Su menor radio de giro, junto con la menor SASA, describe un conjunto de conformaciones relativamente compacto y de exploración limitada en los elementos análizados.  Este resultado proporciona una caracterización consistente de su comportamiento durante la simulación.
+
+La evaluación conjunta de RMSF, SASA y radio de giro muestra que las diferencias entre sistemas involucran tanto la movilidad local, la exposición al solvente y la extensión espacial. e la presen.
+\chapter{Conclusiones}
+
+A partir de los resultados obtenidos mediante los estudios
+computacionales de funcionalización del fullereno C$_{60}$
+con glicina y su interacción con la proteasa NS2B--NS3
+del virus del dengue serotipo 2 (DENV-2), se establecieron
+las siguientes conclusiones:
+
+
+\section{Conclusiones de la funcionalización del fullereno
+C$_{60}$ con glicina}
+
+\begin{itemize}
+
+    \item El análisis de los índices de Fukui permitió
+    identificar sitios susceptibles de funcionalización
+    sobre la estructura del fullereno C$_{60}$ y orientar
+    la evaluación de las adiciones sucesivas de glicina.
+
+    \item La comparación de las energías relativas de
+    las configuraciones evaluadas mostró que la
+    posición de los grupos de glicina influye en
+    la estabilidad energética de los derivados.
+    Por lo tanto, las distintas posibilidades
+    de adición no resultaron energéticamente
+    equivalentes.
+
+    \item La evaluación secuencial de hasta cuatro
+    adiciones de glicina permitió seleccionar
+    una configuración de C$_{60}$(Gly)$_4$
+    de menor energía relativa dentro del conjunto
+    estudiado. Esta estructura constituyó el
+    modelo empleado para los análisis posteriores
+    de propiedades electrónicas e interacción
+    molecular con la proteasa NS2B--NS3.
+
+    \item Los resultados muestran que la selección
+    de los sitios de funcionalización requiere
+    considerar tanto la reactividad local como
+    la estabilidad relativa de las estructuras,
+    debido a que ambos criterios describen
+    propiedades diferentes del sistema.
+
+\end{itemize}
+
+\section{Conclusiones de las propiedades electrónicas
+y electrostáticas}
+
+\begin{itemize}
+
+    \item La funcionalización del fullereno C$_{60}$
+    con cuatro unidades de glicina produjo una
+    disminución del potencial de ionización de
+    7.608 a 6.849 eV, equivalente a 0.759 eV.
+    Este resultado indica que la incorporación
+    de glicina modifica la energía asociada
+    con la extracción de un electrón del sistema.
+
+    \item La afinidad electrónica disminuyó de
+    2.454 eV para el C$_{60}$ a 1.779 eV para
+    C$_{60}$(Gly)$_4$, con una diferencia de
+    0.675 eV. Por lo tanto, la funcionalización
+    modificó tanto las propiedades relacionadas
+    con la pérdida como con la incorporación
+    de electrones.
+
+    \item El análisis del potencial electrostático
+    evidenció una distribución superficial
+    heterogénea en los derivados funcionalizados,
+    con regiones de diferente carácter
+    electrostático asociadas con los grupos
+    incorporados y con la superficie carbonada
+    del fullereno.
+
+    \item La incorporación sucesiva de glicina
+    modificó la distribución del potencial
+    electrostático respecto al C$_{60}$ original.
+    Estas diferencias permiten identificar
+    regiones con características electrostáticas
+    distintas, relevantes para el análisis
+    posterior del reconocimiento molecular.
+
+\end{itemize}
+
+\section{Conclusiones del acoplamiento molecular
+con la proteasa NS2B--NS3}
+
+\begin{itemize}
+
+    \item Los estudios de acoplamiento molecular
+    permitieron identificar configuraciones
+    de interacción del derivado
+    C$_{60}$(Gly)$_4$ con la proteasa NS2B--NS3,
+    tanto en la región ortostérica como en
+    regiones alostéricas, además de explorar
+    posiciones mediante acoplamiento ciego.
+
+    \item Entre las configuraciones evaluadas,
+    el acoplamiento alostérico presentó una
+    energía de unión calculada de aproximadamente
+    $-4.10$ kcal/mol, mientras que el acoplamiento
+    ortostérico presentó un valor cercano a
+    $-3.19$ kcal/mol. Esta diferencia favorece
+    energéticamente la configuración alostérica
+    dentro de los modelos examinados, aunque
+    no constituye una demostración de mayor
+    afinidad experimental.
+
+    \item Los resultados del acoplamiento
+    muestran que C$_{60}$(Gly)$_4$ puede adoptar
+    diferentes orientaciones y establecer
+    interacciones con distintas regiones
+    de la proteasa. Por ello, la evaluación
+    de una sola configuración de unión
+    no resulta suficiente para describir
+    todas las posibilidades de reconocimiento
+    molecular del derivado.
+
+    \item La comparación con los ligandos
+    de referencia benzamida y 246DA permitió
+    incorporar sistemas de contraste para
+    el análisis posterior de dinámica molecular.
+    Sin embargo, las diferencias entre las
+    configuraciones de acoplamiento no
+    permiten establecer por sí solas
+    un mecanismo de inhibición enzimática.
+
+\end{itemize}
+
+\section{Conclusiones de la dinámica molecular}
+
+\begin{itemize}
+
+    \item Las simulaciones de dinámica molecular
+    de 100 ns permitieron examinar el
+    comportamiento estructural de la proteasa
+    NS2B--NS3 libre y en presencia de los
+    diferentes ligandos. Los resultados
+    mostraron variaciones en la movilidad
+    conformacional, la exposición al solvente
+    y la compactación de los sistemas
+    durante las trayectorias analizadas.
+
+    \item El análisis de componentes principales
+    mediante una base común de 247 átomos
+    C$\alpha$ permitió comparar las
+    distribuciones conformacionales de los
+    seis sistemas sobre los mismos ejes.
+    Las diferencias observadas en PC1 y PC2
+    indican que las trayectorias exploraron
+    regiones distintas del espacio
+    conformacional proyectado.
+
+    \item Los paisajes de energía libre
+    mostraron diferencias en la distribución
+    de las conformaciones muestreadas,
+    con una ocupación comprendida entre
+    127 y 446 celdas de una cuadrícula
+    común de $48 \times 48$. Estos
+    resultados evidencian distintos
+    patrones de ocupación conformacional,
+    sin establecer un orden de estabilidad
+    termodinámica entre los sistemas.
+
+    \item El análisis de RMSF permitió
+    identificar regiones de la proteasa
+    con diferencias localizadas de
+    movilidad. El sistema ortostérico
+    con C$_{60}$(Gly)$_4$ presentó
+    fluctuaciones pronunciadas en
+    determinados segmentos, mientras
+    que otros sistemas conservaron
+    amplitudes menores en esas regiones.
+
+    \item Los perfiles de SASA mostraron
+    diferencias en la exposición de
+    la proteína al solvente. La forma
+    libre presentó valores generalmente
+    superiores a los de varios sistemas
+    con ligando, aunque se observaron
+    fluctuaciones y solapamientos
+    entre las trayectorias.
+
+    \item El radio de giro permitió
+    identificar diferencias en la
+    extensión espacial de la proteasa.
+    El sistema alostérico con
+    C$_{60}$(Gly)$_4$ presentó un
+    incremento después de aproximadamente
+    80 ns, alcanzando valores cercanos
+    a 2.2 nm, compatible con una
+    conformación globalmente más extendida
+    durante ese intervalo.
+
+    \item El sistema obtenido mediante
+    acoplamiento ciego presentó valores
+    de radio de giro próximos a
+    1.85--1.90 nm después del ajuste
+    inicial, acompañados de una
+    superficie accesible al solvente
+    relativamente menor y una
+    distribución más concentrada
+    en PC1 y PC2. La concordancia
+    entre estos parámetros describe
+    un comportamiento relativamente
+    compacto durante la simulación,
+    sin demostrar por sí solo una
+    mayor estabilidad termodinámica.
+
+    \item La evaluación conjunta de
+    PCA, FEL, RMSF, SASA y radio de giro
+    mostró que las diferencias
+    conformacionales entre los sistemas
+    no se expresan de manera uniforme
+    en todos los parámetros. Por lo
+    tanto, la interpretación de la
+    dinámica de la proteasa requiere
+    considerar tanto los movimientos
+    globales como las fluctuaciones
+    locales y los cambios de exposición
+    al solvente.
+
+\end{itemize}
+
+\section{Conclusiones generales}
+
+\begin{itemize}
+
+    \item La evaluación computacional
+    de las adiciones sucesivas de glicina
+    permitió seleccionar una estructura
+    de C$_{60}$(Gly)$_4$ de menor
+    energía relativa entre las
+    configuraciones estudiadas,
+    cumpliendo con el objetivo de
+    identificar un modelo molecular
+    para su posterior caracterización
+    e interacción con la proteasa
+    NS2B--NS3.
+
+    \item La funcionalización con glicina
+    modificó las propiedades electrónicas
+    y la distribución electrostática
+    del fullereno, lo que demuestra
+    que la incorporación de grupos
+    funcionales constituye una
+    estrategia para modificar las
+    características fisicoquímicas
+    del C$_{60}$.
+
+    \item El acoplamiento molecular
+    permitió identificar diferentes
+    configuraciones de interacción
+    entre C$_{60}$(Gly)$_4$ y
+    NS2B--NS3, mientras que la
+    dinámica molecular mostró
+    comportamientos conformacionales
+    distintos según el sistema
+    evaluado.
+
+    \item Los resultados obtenidos
+    proporcionan evidencia
+    computacional sobre las
+    posibilidades de reconocimiento
+    molecular del derivado
+    C$_{60}$(Gly)$_4$ con la proteasa
+    NS2B--NS3 de DENV-2. Sin embargo,
+    no permiten confirmar actividad
+    inhibitoria, por lo que se
+    requieren estudios adicionales
+    para determinar si las
+    interacciones y modificaciones
+    conformacionales observadas
+    afectan la función catalítica
+    de la enzima.
+
+\end{itemize}
+
+
+\chapter{Perspectivas}
+\begin{itemize}
+\item Ampliar el estudio de la funcionalización del fullereno C$_{60}$ mediante la incorporación de otros aminoácidos, particularmente arginina, con el proposito de evaluar la influencia de la naturaleza química de los grupos funcionales sobre la estabuilidad estructural. Las propiedades electrónicas y la reactividad de los derivados obtenidos. 
+\item Realizar estudios de los derivados  C$_{60}$ con la proteasaNS2B-NS3 del virus del dengue serotipo2 en su conformación cerrada a fin de examinar las diferencias en los modos de interacción respecto a la conformación abierta inactiva considerada en este trabajo. 
+\item Desarrolar simulaciones de dinámica molecular de los complejos proteina-ligando con el propósito de analizar la persistencia de las interacciones, la movilidad conformacional y los posibles cambios estructurales asociados con la presencia de los derivados funcionalizados. 
+\end{itemize}
+
+
+gracias 

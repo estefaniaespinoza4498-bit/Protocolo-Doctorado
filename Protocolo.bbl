@@ -1,33 +1,5 @@
 \begin{thebibliography}{10}
 
-\bibitem{li2020insights}
-Q.~Li and C.~Kang, ``{Insights into structures and dynamics of flavivirus
-  proteases from NMR studies},'' {\em International Journal of Molecular
-  Sciences}, vol.~21, no.~7, p.~2527, 2020.
-
-\bibitem{de2011binding}
-L.~De~La~Cruz, T.~H.~D. Nguyen, K.~Ozawa, J.~Shin, B.~Graham, T.~Huber, and
-  G.~Otting, ``{Binding of low molecular weight inhibitors promotes large
-  conformational changes in the dengue virus NS2B-NS3 protease: fold analysis
-  by pseudocontact shifts},'' {\em Journal of the American Chemical Society},
-  vol.~133, no.~47, pp.~19205--19215, 2011.
-
-\bibitem{maus2021sar}
-H.~Maus, F.~Barthels, S.~J. Hammerschmidt, K.~Kopp, B.~Millies, A.~Gellert,
-  A.~Ruggieri, and T.~Schirmeister, ``{SAR of novel benzothiazoles targeting an
-  allosteric pocket of DENV and ZIKV NS2B-NS3 proteases},'' {\em Bioorganic \&
-  Medicinal Chemistry}, vol.~47, p.~116392, 2021.
-
-\bibitem{nanaware2021dengue}
-N.~Nanaware, A.~Banerjee, S.~Mullick~Bagchi, P.~Bagchi, and A.~Mukherjee,
-  ``{Dengue virus infection: a tale of viral exploitations and host
-  responses},'' {\em Viruses}, vol.~13, no.~10, p.~1967, 2021.
-
-\bibitem{medrano2012grafeno}
-M.~G.~M. Medrano, H.~C. Rosu, and L.~T. Gonz{\'a}lez, ``{Grafeno: el
-  al{\'o}tropo m{\'a}s prometedor del carbono},'' {\em Acta Universitaria},
-  vol.~22, no.~3, pp.~20--23, 2012.
-
 \bibitem{contreras2021aspectos}
 M.~Contreras, A.~V. Guill{\'e}n, M.~A. Rinc{\'o}n, R.~Moreira, and D.~Callejas,
   ``{Aspectos gen{\'e}ticos del virus del dengue},'' {\em QhaliKay Revista de
@@ -102,6 +74,17 @@ M.~Diosa-Toro, K.~R. Prasanth, S.~S. Bradrick, and M.~A. Garcia~Blanco, ``{Role
   of RNA-binding proteins during the late stages of flavivirus replication
   cycle},'' {\em Virology Journal}, vol.~17, no.~1, p.~60, 2020.
 
+\bibitem{iupacCofactors}
+{IUPAC}, ``Cofactors.'' Compendium of Chemical Terminology (Gold Book).
+\newblock Consultado el 30 de noviembre de 2026.
+
+\bibitem{niyomrattanakit2004identification}
+P.~Niyomrattanakit, P.~Winoyanuwattikun, S.~Chanprapaph, C.~Angsuthanasombat,
+  S.~Panyim, and G.~Katzenmeier, ``Identification of residues in the dengue
+  virus type 2 {NS2B} cofactor that are critical for {NS3} protease
+  activation,'' {\em Journal of Virology}, vol.~78, no.~24, pp.~13708--13716,
+  2004.
+
 \bibitem{lescar2008towards}
 J.~Lescar, D.~Luo, T.~Xu, A.~Sampath, S.~P. Lim, B.~Canard, and S.~G.
   Vasudevan, ``{Towards the design of antiviral inhibitors against
@@ -119,6 +102,24 @@ P.~Erbel, N.~Schiering, A.~D'Arcy, M.~Renatus, M.~Kroemer, S.~P. Lim, Z.~Yin,
 D.~Luo, S.~G. Vasudevan, and J.~Lescar, ``{The flavivirus NS2B-NS3
   protease--helicase as a target for antiviral drug development},'' {\em
   Antiviral Research}, vol.~118, pp.~148--158, 2015.
+
+\bibitem{li2020insights}
+Q.~Li and C.~Kang, ``{Insights into structures and dynamics of flavivirus
+  proteases from NMR studies},'' {\em International Journal of Molecular
+  Sciences}, vol.~21, no.~7, p.~2527, 2020.
+
+\bibitem{de2011binding}
+L.~De~La~Cruz, T.~H.~D. Nguyen, K.~Ozawa, J.~Shin, B.~Graham, T.~Huber, and
+  G.~Otting, ``{Binding of low molecular weight inhibitors promotes large
+  conformational changes in the dengue virus NS2B-NS3 protease: fold analysis
+  by pseudocontact shifts},'' {\em Journal of the American Chemical Society},
+  vol.~133, no.~47, pp.~19205--19215, 2011.
+
+\bibitem{maus2021sar}
+H.~Maus, F.~Barthels, S.~J. Hammerschmidt, K.~Kopp, B.~Millies, A.~Gellert,
+  A.~Ruggieri, and T.~Schirmeister, ``{SAR of novel benzothiazoles targeting an
+  allosteric pocket of DENV and ZIKV NS2B-NS3 proteases},'' {\em Bioorganic \&
+  Medicinal Chemistry}, vol.~47, p.~116392, 2021.
 
 \bibitem{nitsche2023targeting}
 C.~Nitsche and G.~Otting, ``{Targeting the dengue virus NS2B-NS3 protease:
@@ -141,6 +142,11 @@ G.~Fajardo-Dolci, J.~Meljem-Moctezuma, E.~Vicente-Gonz{\'a}lez, F.~V.
 \bibitem{salvadorgenetica}
 Y.~M.~U. Salvador and B.~N.~R. Jaramillo, ``{Gen{\'e}tica del hu{\'e}sped y
   evidencias funcionales de la severidad de la enfermedad del dengue},''
+
+\bibitem{nanaware2021dengue}
+N.~Nanaware, A.~Banerjee, S.~Mullick~Bagchi, P.~Bagchi, and A.~Mukherjee,
+  ``{Dengue virus infection: a tale of viral exploitations and host
+  responses},'' {\em Viruses}, vol.~13, no.~10, p.~1967, 2021.
 
 \bibitem{st2019adaptive}
 A.~L. St.~John and A.~P. Rathore, ``{Adaptive immune responses to primary and
@@ -173,6 +179,12 @@ J.~Zephyr, D.~N. Rao, C.~Johnson, A.~M. Shaqra, E.~A. Nalivaika, A.~Jordan,
   inhibitors of the flavivirus NS2B-NS3 protease},'' {\em Bioorganic
   Chemistry}, vol.~131, p.~106269, 2023.
 
+\bibitem{frimayanti2011design}
+N.~Frimayanti, C.~F. Chee, S.~M. Zain, and N.~A. Rahman, ``Design of new
+  competitive dengue {NS2B/NS3} protease inhibitors---a computational
+  approach,'' {\em International Journal of Molecular Sciences}, vol.~12,
+  no.~2, pp.~1089--1100, 2011.
+
 \bibitem{cdc2024dengueclinical}
 {Centers for Disease Control and Prevention}, ``{Clinical features of
   dengue}.'' \url{https://www.cdc.gov/dengue/hcp/clinical-signs/index.html},
@@ -196,6 +208,11 @@ D.~Aynekulu~Mersha, I.~Van Der~Sterren, L.~Van~Leeuwen, T.~Langerak, M.~Hakim,
 \bibitem{domingo2010nanotecnologia}
 P.~A.~S. Domingo, {\em {La nanotecnolog{\'\i}a}}, vol.~11.
 \newblock Editorial CSIC-CSIC Press, 2010.
+
+\bibitem{medrano2012grafeno}
+M.~G.~M. Medrano, H.~C. Rosu, and L.~T. Gonz{\'a}lez, ``{Grafeno: el
+  al{\'o}tropo m{\'a}s prometedor del carbono},'' {\em Acta Universitaria},
+  vol.~22, no.~3, pp.~20--23, 2012.
 
 \bibitem{poole2007introduccion}
 C.~P. Poole and F.~J. Owens, {\em {Introducci{\'o}n a la nanotecnolog{\'\i}a}}.
@@ -335,6 +352,16 @@ C.~A. Celaya, D.~G. Araiza, and M.~Reina, ``{Administraci{\'o}n y detecci{\'o}n
 R.~Partha and J.~L. Conyers, ``{Biomedical applications of functionalized
   fullerene-based nanomaterials},'' {\em International Journal of
   Nanomedicine}, pp.~261--275, 2009.
+
+\bibitem{amberhubMatrix}
+{AMBER-hub}, ``Matrix: coordinate covariance and dynamic cross-correlation.''
+  Documentaci{\'o}n de CPPTRAJ.
+\newblock Consultado el 30 de noviembre de 2026.
+
+\bibitem{amberhubPCA}
+{AMBER-hub}, ``Introduction to principal component analysis.''
+  Documentaci{\'o}n de CPPTRAJ.
+\newblock Consultado el 30 de noviembre de 2026.
 
 \bibitem{frisch2016gaussian}
 M.~Frisch, ``{Gaussian 16/Gaussian},'' 2016.

@@ -1,55 +1,52 @@
-This is BibTeX, Version 0.99e
+This is BibTeX, Version 0.99d (TeX Live 2022/dev/Debian)
 Capacity: max_strings=200000, hash_size=200000, hash_prime=170003
-The top-level auxiliary file: Protocolo.aux
-Reallocating 'name_of_file' (item size: 1) to 7 items.
+The top-level auxiliary file: Protocolo-revisado.aux
 The style file: ieeetr.bst
-Reallocating 'name_of_file' (item size: 1) to 4 items.
 Database file #1: ref.bib
-Warning--I didn't find a database entry for "frimayanti2011design"
 Warning--empty journal in salvadorgenetica
 Warning--empty year in salvadorgenetica
 Warning--empty journal in roquefactores
 Warning--empty year in roquefactores
 Warning--empty journal in andrada2012nanotecnologia
-You've used 67 entries,
+You've used 72 entries,
             1876 wiz_defined-function locations,
-            877 strings with 20234 characters,
-and the built_in function-call counts, 20489 in all, are:
-= -- 1955
-> -- 1085
+            900 strings with 21075 characters,
+and the built_in function-call counts, 21741 in all, are:
+= -- 2085
+> -- 1131
 < -- 0
-+ -- 387
-- -- 320
-* -- 1538
-:= -- 2973
-add.period$ -- 70
-call.type$ -- 67
-change.case$ -- 62
++ -- 405
+- -- 333
+* -- 1616
+:= -- 3143
+add.period$ -- 78
+call.type$ -- 72
+change.case$ -- 67
 chr.to.int$ -- 0
-cite$ -- 72
-duplicate$ -- 1040
-empty$ -- 1665
-format.name$ -- 320
-if$ -- 4943
+cite$ -- 77
+duplicate$ -- 1092
+empty$ -- 1788
+format.name$ -- 333
+if$ -- 5253
 int.to.chr$ -- 0
-int.to.str$ -- 67
-missing$ -- 65
-newline$ -- 209
-num.names$ -- 67
-pop$ -- 163
+int.to.str$ -- 72
+missing$ -- 67
+newline$ -- 227
+num.names$ -- 72
+pop$ -- 186
 preamble$ -- 1
 purify$ -- 0
 quote$ -- 0
-skip$ -- 804
+skip$ -- 850
 stack$ -- 0
-substring$ -- 1162
-swap$ -- 515
+substring$ -- 1250
+swap$ -- 539
 text.length$ -- 0
 text.prefix$ -- 0
 top$ -- 0
 type$ -- 0
 warning$ -- 5
-while$ -- 176
-width$ -- 69
-write$ -- 689
-(There were 6 warnings)
+while$ -- 187
+width$ -- 74
+write$ -- 738
+(There were 5 warnings)

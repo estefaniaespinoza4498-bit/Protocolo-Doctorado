@@ -1,0 +1,27 @@
+REVISIÓN DEL PROTOCOLO — 30 DE NOVIEMBRE DE 2026
+
+Se actualizaron las fuentes LaTeX, la bibliografía, la figura DCCM y Protocolo.pdf.
+Respaldo: respaldo-revision-integral-20261130-134028.
+
+CAMBIOS
+Se ampliaron las introducciones de dinámica molecular, RMSD, RMSF, SASA, radio de giro, DCCM, PCA común y FEL para explicar su propósito y lectura. Se revisaron ortografía y terminología; PC1 y PC2 se presentan como texto. Las referencias a subfiguras siguen la forma Figura X(a). Las citas permanecen en los pies, pero se excluyen de las entradas abreviadas del índice.
+Se justificó el término cofactor proteico NS2B con bibliografía de enzimología y literatura experimental sobre NS2B–NS3.
+Se aclaró que el modelo inicial es la conformación abierta e inactiva; la cerrada permanece como antecedente y perspectiva futura.
+Se distinguieron la preparación con CHARMM-GUI y la dinámica preliminar con CHARMM36, seleccionado frente a GROMOS, de las simulaciones posteriores independientes en AMBER de complejos y proteína libre.
+Se incorporaron los procedimientos verificables en ~/Campo-amber/comparative_analysis_all6_20261002: procesamiento, 247 átomos C alfa, 1000 cuadros por sistema, DCCM, base común del PCA y definición del FEL.
+
+CORRECCIONES IMPORTANTES
+1. Las conclusiones contenían energías incompatibles con los resultados. Para C60(Gly)4 se corrigieron los mínimos: ciego −8.60, ortostérico −7.90 y alostérico −3.80 kcal/mol. La pose alostérica seleccionada es −3.60 kcal/mol. Se distingue mínimo de pose seleccionada y puntuación de acoplamiento de afinidad experimental.
+2. Las imágenes (c) y (d) de la DCCM estaban intercambiadas respecto al pie. Se corrigieron en el SVG y el PDF: (c) fullereno ortostérico, (d) 246DA, como en PCA y FEL.
+3. Se contrastaron los valores de DCCM discutidos con las matrices numéricas y se corrigieron las interpretaciones incompatibles.
+4. El sistema ciego ocupa PC1 positivo, no el origen. PC1 y PC2 explican conjuntamente 49.71 % de la varianza. Se distinguen angstroms en PCA y nanómetros en FEL.
+5. Las conclusiones conservan sus apartados y se vinculan con los objetivos. Los cambios electrónicos respaldan esa parte de la hipótesis; los contactos describen el reconocimiento del derivado. No se afirma una mejora de afinidad frente al fullereno prístino porque no se calculó esa comparación.
+6. Se retiraron interpretaciones de daño estructural o transición abierta/cerrada que no se desprenden por sí solas del RMSD, PCA o FEL.
+
+DATOS METODOLÓGICOS POR PRECISAR
+A. AMBER: nombre y versión exactos del campo de fuerzas proteico, parámetros y cargas de ligandos, y condiciones completas de preparación y producción. Estos detalles requieren los archivos originales de las simulaciones; no se inventaron.
+B. FEL: identificar el script que generó la figura final y confirmar discretización, suavizado y tratamiento de regiones no muestreadas. Hay variantes con distinto número de intervalos; no se atribuyeron a la figura final los parámetros de un script anterior.
+C. Ramachandran: las evaluaciones inicial y posterior muestran distintos números de residuos evaluados (237 y 121). Conviene aclarar la selección antes de comparar directamente sus porcentajes como mejora de toda la estructura.
+
+VERIFICACIÓN
+Compilación sin referencias o citas indefinidas y sin avisos de cajas desbordadas. Revisión visual de páginas de cofactor, metodología, DCCM, PCA, FEL y conclusiones. Índices sin comandos de cita. Permanecen advertencias tipográficas de la plantilla y campos bibliográficos preexistentes incompletos.

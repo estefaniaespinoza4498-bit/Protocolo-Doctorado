@@ -28,16 +28,16 @@ Las propuestas estructurales se optimizaron mediante la teoría del funcional de
 \section{Evaluación de la reactividad global y mapa de potencial electrostático}
 Se evaluaron los descriptores de reactividad global para analizar la facilidad del aducto para donar o aceptar electrones y su relación con un posible comportamiento antioxidante. Para ello, se calcularon las energías del sistema en sus estados neutro, aniónico y catiónico, lo que permitió obtener el potencial de ionización ($I$) y la afinidad electrónica ($A$). Estos parámetros permitieron caracterizar la susceptibilidad y predisposición del sistema a reaccionar ante diversas especies químicas.
 
-Para identificar los sitios propensos a interacciones electrostáticas, se generó la superficie de mapa de potencial electrostático (MEP, por sus siglas en inglés) para el ligando C\textsubscript{60}(Gly)\textsubscript{4}. El MEP representa el potencial electrostático sobre una superficie de densidad electrónica constante alrededor de la molécula. La visualización se realizó mediante un código de colores estándar: las regiones rojas representan potencial negativo (zonas ricas en electrones o de carácter nucleofílico), las regiones azules representan potencial positivo (zonas deficientes en electrones o de carácter electrófilo) y las regiones verde-amarillas indican zonas con potencial cercano a cero en la escala de representación utilizada. De esta manera, se determinaron los sitios clave de la molécula capaces de establecer interacciones por fuerzas electrostáticas con el entorno proteico.
+Para identificar los sitios propensos a interacciones electrostáticas, se generó el mapa de potencial electrostático (MEP, por sus siglas en inglés) para el ligando C\textsubscript{60}(Gly)\textsubscript{4}. El MEP representa el potencial electrostático sobre una superficie de densidad electrónica constante alrededor de la molécula. La visualización se realizó mediante un código de colores estándar: las regiones rojas representan potencial negativo (zonas ricas en electrones o de carácter nucleofílico), las regiones azules representan potencial positivo (zonas deficientes en electrones o de carácter electrófilo) y las regiones verde-amarillas indican zonas con potencial cercano a cero en la escala de representación utilizada. De esta manera, se determinaron los sitios clave de la molécula capaces de establecer interacciones por fuerzas electrostáticas con el entorno proteico.
 
 \section{Acoplamiento molecular}
-Para explorar el potencial inhibidor del sistema de fullereno C\textsubscript{60} funcionalizado con 4 glicinas sobre la proteína de replicación del virus del dengue (complejo NS2B-NS3) en su conformación abierta e inactiva, se llevó a cabo la reconstrucción de las regiones faltantes de la estructura utilizando la plataforma CHARMM-GUI. A partir de la estructura cristalográfica obtenida del Protein Data Bank (PDB ID: 2FOM), se modelaron los residuos no definidos correspondientes a los extremos N- y C-terminales. La calidad geométrica del modelo se evaluó mediante un mapa de Ramachandran, verificando los ángulos de torsión permitidos ($\phi$ y $\psi$) en la cadena principal. Posteriormente, la estructura se sometió a una minimización de energía empleando el campo de fuerza GROMOS 54A7 en el programa GROMACS.
+Para explorar el potencial inhibidor del sistema de fullereno C\textsubscript{60} funcionalizado con 4 glicinas sobre la proteína de replicación del virus del dengue (complejo NS2B--NS3) en su conformación abierta e inactiva, se llevó a cabo la reconstrucción de las regiones faltantes de la estructura utilizando la plataforma CHARMM-GUI. A partir de la estructura cristalográfica obtenida del Protein Data Bank (PDB ID: 2FOM), se modelaron los residuos no definidos correspondientes a los extremos N- y C-terminales. La calidad geométrica del modelo se evaluó mediante un mapa de Ramachandran, verificando los ángulos de torsión permitidos ($\phi$ y $\psi$) en la cadena principal. Posteriormente, la estructura se sometió a una minimización de energía empleando el campo de fuerza CHARMM36 en el programa GROMACS.
 
 El modelo resultante se preparó para el acoplamiento molecular a través de la interfaz AutoDockTools. Durante este proceso, se eliminaron las moléculas de agua cristalográficas, se añadieron los hidrógenos polares necesarios y se asignaron las cargas parciales de tipo Kollman. Asimismo, se revisaron manualmente los residuos sin carga asignada para corregir posibles desbalances energéticos antes de exportar la estructura en formato PDBQT.
 
-Finalmente, se definió una caja de búsqueda (\textit{grid box}) centrada en la región de interés con los parámetros ajustados para la simulación. Para el análisis posterior de las conformaciones, se estableció un umbral de tolerancia de RMSD de 8 Å para el agrupamiento de las poses, determinado a partir de la visualización estructural del complejo proteína-ligando.
+Finalmente, se definió una caja de búsqueda (\textit{grid box}) centrada en la región de interés con los parámetros ajustados para la simulación. Para el análisis posterior de las conformaciones, se utilizaron umbrales de RMSD específicos: 5~\AA{} para la benzamida, 8~\AA{} para 246DA y 4~\AA{} para los tres acoplamientos del C\textsubscript{60}(Gly)\textsubscript{4}, de acuerdo con los cálculos descritos en Resultados.
 \section{Simulaciones de acoplamiento molecular con AutoDock Vina}
-Las simulaciones de acoplamiento molecular (\textit{docking}) se llevaron a cabo utilizando el software AutoDock Vina. Las estructuras del receptor y los ligandos se prepararon y definieron en formato pdbqt. La ejecución del programa generó un total de 100 conformaciones de acoplamiento, cada una asociada a su respectiva energía de afinidad de unión. Para la separación y gestión individual de estas conformaciones, se utilizó la herramienta \texttt{vina\_split}.
+Las simulaciones de acoplamiento molecular (\textit{docking}) se llevaron a cabo utilizando el software AutoDock Vina. Las estructuras del receptor y los ligandos se prepararon y definieron en formato PDBQT. Se utilizó una exhaustividad de 80 y se obtuvieron 100 conformaciones de acoplamiento por sistema, cada una asociada a su respectiva puntuación de acoplamiento. Para la separación y gestión individual de estas conformaciones, se utilizó la herramienta \texttt{vina\_split}.
 
 A partir de las conformaciones obtenidas, se realizó un análisis visual y un agrupamiento (\textit{clustering}) en función de su energía relativa, aplicando un umbral de corte basado en la raíz de la desviación cuadrática media (RMSD). Finalmente, se construyeron los histogramas de distribución para evaluar las conformaciones comprendidas dentro de dicho umbral de tolerancia en concordancia con sus correspondientes valores de energía de unión.
 
@@ -56,31 +56,71 @@ A partir de las conformaciones obtenidas, se realizó un análisis visual y un a
 % 
 % %
 
-\section{Preparación del sistema y solvatación}
+\section{Dinámica preliminar de la proteína para el acoplamiento}
+\label{sec:dm_preliminar}
 
-La estructura tridimensional de la proteína NS2B-NS3 se obtuvo de la base de datos Protein Data Bank. La generación de los parámetros de topología y la preparación general del sistema se llevaron a cabo mediante el programa GROMACS. La proteína se ubicó en el centro de una caja de simulación cúbica, manteniendo una distancia mínima de 1.0 nm entre la superficie proteica y los bordes de la caja. Posteriormente, el entorno se solvató utilizando el modelo de agua SPC/E y se neutralizó la carga total del sistema mediante la adición de contraiones de Na\textsuperscript{+} y Cl\textsuperscript{-} empleando la herramienta gmx genion.
+Antes de los acoplamientos, se evaluó la proteína reconstruida con CHARMM-GUI mediante una dinámica molecular independiente de la comparación posterior de complejos. Tras contrastar pruebas de preparación con GROMOS y CHARMM36, se seleccionó CHARMM36 para esta etapa. Los parámetros de las subsecciones siguientes corresponden a la simulación preliminar de la proteína en GROMACS.
 
-\section{Minimización de energía}
+\subsection{Preparación del sistema y solvatación}
+
+La estructura tridimensional de la proteína NS2B--NS3 se obtuvo de la base de datos Protein Data Bank. La generación de los parámetros de topología y la preparación general del sistema se llevaron a cabo mediante el programa GROMACS. La proteína se ubicó en el centro de una caja de simulación cúbica, manteniendo una distancia mínima de 1.0 nm entre la superficie proteica y los bordes de la caja. Posteriormente, el entorno se solvató utilizando el modelo de agua SPC/E y se neutralizó la carga total del sistema mediante la adición de contraiones de Na\textsuperscript{+} y Cl\textsuperscript{-} empleando la herramienta gmx genion.
+
+\subsection{Minimización de energía}
 
 Para eliminar posibles choques estéricos y tensiones estructurales entre la proteína y el disolvente, el sistema se sometió a una minimización de energía utilizando el algoritmo de descenso más pronunciado (steepest descent). Esta etapa se configuró con un tamaño de paso inicial de 0.01 nm y un límite máximo de 50,000 pasos, dándose por concluida al alcanzar el criterio de convergencia con una fuerza máxima inferior a 1000.0 kJ/(mol·nm).
 
-\section{Fases de equilibrio (NVT y NPT)}
+\subsection{Fases de equilibrio (NVT y NPT)}
 
 El equilibrio del sistema se efectuó en dos etapas sucesivas manteniendo restricciones de posición sobre los átomos pesados de la proteína (-DPOSRES). En primer lugar, se llevó a cabo una fase NVT a volumen constante durante 1000 ps (1 ns) empleando el integrador leap-frog con un paso de tiempo de 2 fs ($dt = 0.002\text{ ps}$). La temperatura se reguló a 300 K mediante el termostato V-rescale ($\tau_t = 0.1\text{ ps}$), acoplando de manera independiente la proteína y el entorno de solvatación, mientras que las velocidades atómicas iniciales se asignaron mediante una distribución de Maxwell-Boltzmann.
 A continuación, se realizó el equilibrio NPT a presión constante durante 1000 ps (1 ns), continuando directamente desde la fase previa. La presión se reguló de manera isotrópica a 1.0 bar mediante el barostato de Parrinello-Rahman ($\tau_p = 2.0\text{ ps}$) con un valor de compresibilidad de $4.5 \times 10^{-5}\text{ bar}^{-1}$, correspondiente al agua líquida. En ambas fases de equilibrio, las interacciones electrostáticas de largo alcance se trataron con el método Particle Mesh Ewald (PME) con un radio de corte de 1.0 nm y un espaciado de malla de Fourier de 0.16 nm, mientras que las interacciones de van der Waals se evaluaron con un límite de corte de 1.0 nm.
 
-\section{Simulación de producción}
+\subsection{Simulación de producción}
 
 Una vez completado el equilibrio, se retiraron las restricciones de posición para proceder con la simulación de producción de dinámica molecular no restringida durante 100 ns ($50 \times 10^6$ pasos) bajo el ensamble NPT, utilizando un paso de integración de 2 fs ($dt = 0.002\text{ ps}$). La temperatura se mantuvo a 300 K mediante el termostato de Nosé-Hoover ($\tau_t = 1.0\text{ ps}$) y la presión a 1.0 bar con el barostato de Parrinello-Rahman ($\tau_p = 5.0\text{ ps}$). Para esta etapa, los cortes electrostáticos y de van der Waals se establecieron en 1.2 nm, aplicando una función de suavizado por fuerza (force-switch) a partir de 1.0 nm para van der Waals y un espaciado de Fourier de 0.12 nm para PME. Se incluyeron correcciones de dispersión para energía y presión, los movimientos de traslación del centro de masa se removieron periódicamente y todos los enlaces que involucran átomos de hidrógeno se restringieron mediante el algoritmo LINCS. Las coordenadas comprimidas de la trayectoria y los datos de energía se almacenaron cada 2 ps para su posterior análisis.
 
-\section{Procesamiento de trayectoria y análisis estructural}
+\subsection{Procesamiento de trayectoria y análisis estructural}
 
-Previo al análisis estructural, las trayectorias se procesaron utilizando gmx trjconv para corregir los efectos de las condiciones periódicas de frontera (-pbc mol -center) y eliminar los movimientos globales de rotación y traslación mediante una superposición de mínimos cuadrados (-fit rot+trans). Asimismo, las moléculas de agua y los iones se removieron del sistema para simplificar el análisis. A partir de la trayectoria resultante, se evaluaron la raíz de la desviación cuadrática media (RMSD), la raíz de la fluctuación cuadrática media (RMSF), el radio de giro, el área superficial accesible al disolvente (SASA) y el número de puentes de hidrógeno. 
+Previo al análisis estructural, las trayectorias se procesaron utilizando gmx trjconv para corregir los efectos de las condiciones periódicas de frontera (-pbc mol -center) y eliminar los movimientos globales de rotación y traslación mediante una superposición de mínimos cuadrados (-fit rot+trans). Asimismo, las moléculas de agua y los iones se removieron del sistema para simplificar el análisis. A partir de la trayectoria resultante, se evaluaron la raíz de la desviación cuadrática media (RMSD), la raíz de la fluctuación cuadrática media (RMSF), el radio de giro, el área superficial accesible al disolvente (SASA) y el número de puentes de hidrógeno.
 
+\section{Dinámica de los complejos y de la proteína libre en AMBER}
 
+Después del acoplamiento se realizaron simulaciones independientes de los cinco complejos proteína--ligando y de una proteína libre de referencia mediante AMBER, con 100~ns de producción por sistema. Esta etapa utilizó una parametrización distinta de la simulación preliminar con CHARMM36; por ello, sus resultados se comparan entre los seis sistemas de AMBER y no se consideran una continuación de la trayectoria preliminar.
 
+\subsection{Análisis comparativo de las trayectorias}
+\label{sec:metodos_analisis}
 
+La comparación incluyó seis sistemas: la proteína libre y los complejos con C\textsubscript{60}(Gly)\textsubscript{4} en las regiones alostérica y ortostérica, el complejo obtenido mediante acoplamiento ciego, el derivado de benzamida en la región alostérica y 246DA en la región ortostérica. El análisis se realizó con CPPTRAJ de AmberTools a partir de 100~ns de producción por sistema, excluyendo las etapas de equilibrio. Se seleccionó una configuración cada 100~ps, para obtener 1000 configuraciones por sistema. La proteína libre utilizada en esta comparación se preparó a partir de las coordenadas proteicas del sistema de acoplamiento ciego, retirando el ligando, y se simuló por separado.
 
+Las trayectorias se recentraron y reconstruyeron bajo condiciones periódicas mediante \texttt{autoimage}. Para los análisis de fluctuación se seleccionaron los 247 átomos C$\alpha$, conservando la misma correspondencia y orden de residuos en los seis sistemas. Los índices 1--62 corresponden al segmento de NS2B, identificado como cadena A en 2FOM, y los índices 63--247 a NS3, cadena B. En las anotaciones estructurales se empleó la numeración de referencia de cada cadena: Gly43--Gly104 para NS2B y Ala1--Lys185 para NS3. Esta numeración se distingue del índice consecutivo utilizado en los perfiles por residuo.
 
+\subsection{Desviación estructural, fluctuaciones y compactación}
 
+El RMSD se calculó tras superponer los átomos C$\alpha$ mediante mínimos cuadrados, utilizando como referencia el primer cuadro de producción de cada sistema. El RMSF se obtuvo por residuo sobre las coordenadas alineadas y describe las fluctuaciones respecto a la posición media. El radio de giro se calculó para los átomos pesados de la proteína mediante \texttt{radgyr}, y el área superficial accesible al disolvente mediante \texttt{surf}, que utiliza la aproximación LCPO. Los perfiles comparativos de SASA corresponden a la selección proteica. Los recuentos de puentes de hidrógeno se obtuvieron con \texttt{hbond}, con una distancia máxima donador--aceptor de 3.0~\AA{} y un ángulo mínimo de 135$^\circ$. Las series temporales representadas se suavizaron con una media móvil de 1~ns; los cálculos de correlación y PCA se realizaron sobre las coordenadas muestreadas, sin aplicar ese suavizado temporal.
+
+\subsection{Correlación cruzada dinámica (DCCM)}
+
+Para cada sistema se calculó una matriz de $247\times247$ correlaciones entre los desplazamientos de los átomos C$\alpha$, después del alineamiento estructural, mediante \texttt{matrix correl} de CPPTRAJ \cite{amberhubMatrix}. Cada elemento se define como
+\begin{equation}
+ C_{ij}=\frac{\left\langle\Delta\mathbf r_i\cdot\Delta\mathbf r_j\right\rangle}{\sqrt{\left\langle\lVert\Delta\mathbf r_i\rVert^2\right\rangle\left\langle\lVert\Delta\mathbf r_j\rVert^2\right\rangle}},
+ \qquad \Delta\mathbf r_i=\mathbf r_i-\left\langle\mathbf r_i\right\rangle.
+\end{equation}
+Los corchetes representan el promedio sobre las configuraciones de la trayectoria. Se utilizó una escala común entre $-1$ y 1 para comparar correlaciones negativas y positivas. Las guías y etiquetas de la figura señalan residuos seleccionados de las regiones de interés y su correspondencia con 2FOM; no modifican los valores de la matriz.
+
+\subsection{Componentes principales en una base común}
+
+Para construir el PCA común se reunieron las 6000 configuraciones de los seis sistemas y se alinearon los átomos C$\alpha$ al primer cuadro del complejo con C\textsubscript{60}(Gly)\textsubscript{4} en la región alostérica. Se calculó una única matriz de covarianza cartesiana de $741\times741$ mediante \texttt{matrix covar}, sin ponderación por masa. La matriz se diagonalizó con \texttt{diagmatrix} y todas las trayectorias se proyectaron sobre los mismos autovectores mediante \texttt{projection} \cite{amberhubPCA}.
+
+Las dos primeras componentes, PC1 y PC2, se utilizaron para representar el espacio conformacional compartido. Esta construcción permite comparar posiciones y dispersiones entre sistemas, porque conserva la referencia estructural, la selección atómica y la base de proyección. Los autovalores se utilizaron para calcular la fracción de varianza explicada por cada componente.
+
+\subsection{Paisajes de energía libre relativa}
+
+Los paisajes se construyeron a partir de la distribución de las proyecciones de cada trayectoria en el plano PC1--PC2. La probabilidad relativa de ocupación se transformó a energía mediante
+\begin{equation}
+ \Delta G(q_1,q_2)=-RT\ln\!\left[\frac{P(q_1,q_2)}{P_{\max}}\right],
+\end{equation}
+donde $q_1$ y $q_2$ son las coordenadas de PC1 y PC2, $P$ es su probabilidad estimada, $P_{\max}$ es el máximo de esa distribución, $R$ es la constante de los gases y $T=300$~K. El máximo de población de cada sistema define su propio cero de energía. Los mapas se interpretaron como distribuciones conformacionales relativas del intervalo muestreado. Para la representación final se expresaron las coordenadas en nm y las energías en kJ/mol; la comparación con las proyecciones en \AA{} utiliza el factor de conversión de 10~\AA{} por nm.
+% REVISION 2026-11-30: el script original guardado usa 48 bins y sigma=1.2,
+% pero existen exportaciones posteriores de 32 bins y escalas locales.
+% Confirmar el script de la figura pca_fel.pdf antes de atribuirle parámetros
+% de discretización/suavizado concretos. No se transfieren los 48 bins por defecto.
 
